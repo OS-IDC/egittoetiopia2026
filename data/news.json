@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:53:56.417Z",
+  "generatedAt": "2026-11-28T23:41:39.646Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -30,13 +30,22 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Yemen: liberata portacontainer sequestrata nel golfo di Aden, equipaggio illeso",
-          "link": "https://www.agenzianova.com/a/0/8073350/2026-11-28/yemen-liberata-portacontainer-sequestrata-nel-golfo-di-aden-equipaggio-illeso",
-          "description": "28 nov 16:52 - (Agenzia Nova) - L'equipaggio della portacontainer Marsa Virgo, battente bandiera panamense, ha ripreso il controllo dell'imbarcazione... (Res)",
-          "pubDate": "2026-11-28T16:52:05+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Yemen: liberata portacontainer sequestrata nel golfo di Aden, equipaggio illeso"
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-11-28T22:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
+          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
+          "link": "https://allafrica.com/stories/202611270343.html",
+          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
+          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
         },
         {
           "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
@@ -199,21 +208,30 @@
           "lang": "en",
           "description": "",
           "titleIt": "Somalia : Somaliland Leads Abraham Accords Predictions On Polymarket"
-        },
-        {
-          "title": "From the Scramble for Africa to Somalia Fragmentation : Will History Repeat Itself ?",
-          "link": "https://wardheernews.com/from-the-scramble-for-africa-to-somalias-fragmentation-will-history-repeat-itself/",
-          "source": "wardheernews.com",
-          "pubDate": "2026-10-22T06:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "From the Scramble for Africa to Somalia Fragmentation : Will History Repeat Itself ?"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027",
+          "link": "https://allafrica.com/stories/202611270344.html",
+          "description": "[WFP] Conflict, extreme weather and economic shocks are driving millions deeper into hunger. A new report examines where the impact will be hardest next year.",
+          "pubDate": "Fri, 27 Nov 2026 12:22:05 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027"
+        },
+        {
+          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
+          "link": "https://allafrica.com/stories/202611270343.html",
+          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
+          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
+        },
         {
           "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
           "link": "https://allafrica.com/stories/202611270280.html",
@@ -251,15 +269,6 @@
           "titleIt": "As foreign troops withdraw from Somalia, could al-Shabab take over?"
         },
         {
-          "title": "Africa: COP31 - New African Development Bank Report Calls for Climate Finance That Promotes Peace",
-          "link": "https://allafrica.com/stories/202611260001.html",
-          "description": "[African Development Bank (AfDB)] Climate and development finance for Africa's fragile and conflict-affected settings must be designed from the outset to prevent conflict and strengthen social cohesion.",
-          "pubDate": "Thu, 26 Nov 2026 02:01:30 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: COP31 - New African Development Bank Report Calls for Climate Finance That Promotes Peace"
-        },
-        {
           "title": "Containing the New War in Northern Ethiopia",
           "link": "https://www.crisisgroup.org/cmt/europe/european-union-ethiopia-eritrea-sudan/containing-new-war-northern-ethiopia",
           "description": "War has returned to northern Ethiopia, raising fears of a wider conflict involving Eritrea. In this excerpt from the EU Watch List 2026 – Autumn Edition , Crisis Group explains how the EU and member states can facilitate talks and prevent escalation.",
@@ -272,35 +281,7 @@
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (3)",
-          "link": "https://www.agenzianova.com/a/0/8073354/2026-11-28/egitto-allo-studio-nuovo-ente-pubblico-privato-per-gli-investimenti-in-africa-3",
-          "description": "28 nov 16:56 - (Agenzia Nova) - Il nuovo organismo rientra in una strategia piu' ampia del Cairo per rafforzare la propria presenza economica... (res)",
-          "pubDate": "2026-11-28T16:56:43+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (3)"
-        },
-        {
-          "title": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (2)",
-          "link": "https://www.agenzianova.com/a/0/8073353/2026-11-28/egitto-allo-studio-nuovo-ente-pubblico-privato-per-gli-investimenti-in-africa-2",
-          "description": "28 nov 16:56 - (Agenzia Nova) - Secondo Abdelatty, gli investimenti egiziani nel continente africano superano attualmente i 14 miliardi di... (res)",
-          "pubDate": "2026-11-28T16:56:43+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa (2)"
-        },
-        {
-          "title": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa",
-          "link": "https://www.agenzianova.com/a/0/8073352/2026-11-28/egitto-allo-studio-nuovo-ente-pubblico-privato-per-gli-investimenti-in-africa",
-          "description": "28 nov 16:56 - (Agenzia Nova) - L'Egitto sta valutando la creazione di un nuovo organismo di investimento a partecipazione pubblica e privata... (res)",
-          "pubDate": "2026-11-28T16:56:43+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: allo studio nuovo ente pubblico-privato per gli investimenti in Africa"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
