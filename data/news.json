@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:14:00.792Z",
+  "generatedAt": "2026-11-30T08:20:27.249Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -30,22 +30,40 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
-          "link": "https://allafrica.com/stories/202611270343.html",
-          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
-          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
+          "title": "Uganda: Uganda's Reliance On Mombasa Puts Northern Corridor Costs Under Scrutiny",
+          "link": "https://allafrica.com/stories/202611300130.html",
+          "description": "[Nile Post] Uganda's heavy reliance on Kenya's Port of Mombasa for international trade is putting the efficiency and cost of the Northern Corridor under renewed scrutiny, with businesses calling for reforms to reduce cargo handling expenses, eliminate middlemen and improve delivery times.",
+          "pubDate": "Mon, 30 Nov 2026 03:55:28 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
+          "titleIt": "Uganda: Uganda's Reliance On Mombasa Puts Northern Corridor Costs Under Scrutiny"
         },
         {
-          "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
-          "link": "https://allafrica.com/stories/202611270280.html",
-          "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
-          "pubDate": "Fri, 27 Nov 2026 10:44:31 GMT",
+          "title": "Africa: CPHIA 2026 Closes in Addis Ababa - Africa Commits to Finance, Make and Lead Its Own Health",
+          "link": "https://allafrica.com/stories/202611300075.html",
+          "description": "[Africa CDC] The continent's largest-ever public health gathering brought together Heads of State, all seven candidates for WHO Director-General and 29,000 participants from 135 countries, as governments committed new resources to health sovereignty and pledged to report back on delivery.",
+          "pubDate": "Mon, 30 Nov 2026 02:56:54 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
+          "titleIt": "Africa: CPHIA 2026 Closes in Addis Ababa - Africa Commits to Finance, Make and Lead Its Own Health"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://wardheernews.com/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-from-kushner-uae-book/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-11-28T22:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
+        },
+        {
+          "title": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book",
+          "link": "https://www.middleeasteye.net/news/sex-drugs-israeli-tech-and-trump-rivalries-five-explosive-claims-kushner-uae-book",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-11-27T00:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sex , drugs , Israeli tech and Trump rivalries : Five explosive claims from Kushner - UAE book"
         },
         {
           "title": "Kenya: Ambassador Del Monaco Unveils Work of Art at the Residence in Nairobi",
@@ -64,6 +82,132 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "As foreign troops withdraw from Somalia, could al-Shabab take over?"
+        },
+        {
+          "title": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis",
+          "link": "https://www.eurasiareview.com/24112026-the-erosion-of-institutional-memory-and-the-crisis-of-governance-in-somalia-and-puntland-analysis/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-11-24T07:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Erosion Of Institutional Memory And The Crisis Of Governance In Somalia And Puntland - Analysis"
+        },
+        {
+          "title": "Turkey aids Somalia in breaking ground on new naval facilities",
+          "link": "http://www.jpost.com/international/article-915680",
+          "source": "jpost.com",
+          "pubDate": "2026-11-22T12:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Turkey aids Somalia in breaking ground on new naval facilities"
+        },
+        {
+          "title": "UAE builds up military bases in Somalia as US expands interest in region",
+          "link": "http://www.jpost.com/middle-east/article-915630",
+          "source": "jpost.com",
+          "pubDate": "2026-11-21T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "UAE builds up military bases in Somalia as US expands interest in region"
+        },
+        {
+          "title": "Somalia expels UAE ambassador , alleging interference",
+          "link": "https://www.jacarandafm.com/news/news/somalia-expels-uae-ambassador-alleging-interference/",
+          "source": "jacarandafm.com",
+          "pubDate": "2026-11-20T06:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia expels UAE ambassador , alleging interference"
+        },
+        {
+          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
+          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
+        },
+        {
+          "title": "America 250 : Trump Issues  Victory Day for WWI  Message – PJ Media",
+          "link": "https://pjmedia.com/catherinesalgado/2026/11/11/america-250-trump-issues-victory-day-for-wwi-message-n4959266",
+          "source": "pjmedia.com",
+          "pubDate": "2026-11-12T03:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "America 250 : Trump Issues  Victory Day for WWI  Message – PJ Media"
+        },
+        {
+          "title": "Hakim Adi  Pan - Africanism and Communism : A pro - Stalinist attempt to erase the Trotskyist alternative Part Eight",
+          "link": "https://www.wsws.org/en/articles/2026/11/10/uael-n10.html",
+          "source": "wsws.org",
+          "pubDate": "2026-11-11T01:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Hakim Adi  Pan - Africanism and Communism : A pro - Stalinist attempt to erase the Trotskyist alternative Part Eight"
+        },
+        {
+          "title": "Somalia : Somaliland President Honours Officer Who Handed Over Suspect in Brother Killing",
+          "link": "https://allafrica.com/stories/202611100061.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-10T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Somaliland President Honours Officer Who Handed Over Suspect in Brother Killing"
+        },
+        {
+          "title": "Somaliland journalist detained after interviewing Somalia presidential hopeful",
+          "link": "https://horseedmedia.net/somaliland-journalist-detained-after-interviewing-somalia-presidential-hopeful/426800/",
+          "source": "horseedmedia.net",
+          "pubDate": "2026-10-24T18:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somaliland journalist detained after interviewing Somalia presidential hopeful"
+        },
+        {
+          "title": "Conflict Should Never Be The First Option : | The Reporter Ethiopia",
+          "link": "https://www.thereporterethiopia.com/53621/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-10-24T08:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Conflict Should Never Be The First Option : | The Reporter Ethiopia"
+        },
+        {
+          "title": "China and Djibouti Send Clear Message to Israel Over Somaliland Recognition",
+          "link": "https://www.garoweonline.com/en/world/africa/china-and-djibouti-send-clear-message-to-israel-over-somaliland-recognition",
+          "source": "garoweonline.com",
+          "pubDate": "2026-10-24T06:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "China and Djibouti Send Clear Message to Israel Over Somaliland Recognition"
+        },
+        {
+          "title": "Why Israeli recognition has been a double - edged sword for Somaliland",
+          "link": "https://www.csmonitor.com/World/Africa/2026/1022/somaliland-recognition-israel-trump",
+          "source": "csmonitor.com",
+          "pubDate": "2026-10-22T09:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Why Israeli recognition has been a double - edged sword for Somaliland"
+        },
+        {
+          "title": "Somalia : Somaliland Leads Abraham Accords Predictions On Polymarket",
+          "link": "https://allafrica.com/stories/202610220051.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-10-22T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Somalia : Somaliland Leads Abraham Accords Predictions On Polymarket"
+        },
+        {
+          "title": "From the Scramble for Africa to Somalia Fragmentation : Will History Repeat Itself ?",
+          "link": "https://wardheernews.com/from-the-scramble-for-africa-to-somalias-fragmentation-will-history-repeat-itself/",
+          "source": "wardheernews.com",
+          "pubDate": "2026-10-22T06:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "From the Scramble for Africa to Somalia Fragmentation : Will History Repeat Itself ?"
         }
       ]
     },
@@ -71,13 +215,31 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Business news: Peru', firmato accordo da 550 milioni di dollari per portare il gas in sette regioni",
-          "link": "https://www.agenzianova.com/a/0/8075865/2026-11-29/business-news-peru-firmato-accordo-da-550-milioni-di-dollari-per-portare-il-gas-in-sette-regioni",
-          "description": "29 nov 23:00 - (Agenzia Nova) - Il governo del Peru' ha firmato con la societa' Calidda un addendum al contratto di concessione che portera'... (Brs)",
-          "pubDate": "2026-11-29T23:00:00+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Business news: Peru', firmato accordo da 550 milioni di dollari per portare il gas in sette regioni"
+          "title": "It Happened Today | Christian History Institute",
+          "link": "https://christianhistoryinstitute.org/dailystory/permalink/frumentius-begged-a-bishop-for-ethiopia-and-he-was-it",
+          "source": "christianhistoryinstitute.org",
+          "pubDate": "2026-11-30T05:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "It Happened Today | Christian History Institute"
+        },
+        {
+          "title": "Africa: CPHIA 2026 Closes in Addis Ababa - Africa Commits to Finance, Make and Lead Its Own Health",
+          "link": "https://allafrica.com/stories/202611300075.html",
+          "description": "[Africa CDC] The continent's largest-ever public health gathering brought together Heads of State, all seven candidates for WHO Director-General and 29,000 participants from 135 countries, as governments committed new resources to health sovereignty and pledged to report back on delivery.",
+          "pubDate": "Mon, 30 Nov 2026 02:56:54 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: CPHIA 2026 Closes in Addis Ababa - Africa Commits to Finance, Make and Lead Its Own Health"
+        },
+        {
+          "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
+          "link": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock",
+          "source": "maritime-executive.com",
+          "pubDate": "2026-11-30T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy"
         },
         {
           "title": "China foreign policy and geo - strategic interests in Africa",
@@ -197,33 +359,6 @@
           "titleIt": "Libyan coast guard rescues 240 migrants"
         },
         {
-          "title": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027",
-          "link": "https://allafrica.com/stories/202611270344.html",
-          "description": "[WFP] Conflict, extreme weather and economic shocks are driving millions deeper into hunger. A new report examines where the impact will be hardest next year.",
-          "pubDate": "Fri, 27 Nov 2026 12:22:05 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: 5 Hunger Hotspots the World Cannot Afford to Ignore in 2027"
-        },
-        {
-          "title": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
-          "link": "https://allafrica.com/stories/202611270343.html",
-          "description": "[WFP] Rome -- Sudan, South Sudan, Somalia, parts of Nigeria and Yemen remain hotspots of highest concern with Southern Africa and the Central American Dry Corridor among new additions",
-          "pubDate": "Fri, 27 Nov 2026 12:21:02 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: El Niño Adds New Hunger Hotspots As Conflict Continues to Drive Risk of Famine, Warn FAO and WFP"
-        },
-        {
-          "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
-          "link": "https://allafrica.com/stories/202611270280.html",
-          "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
-          "pubDate": "Fri, 27 Nov 2026 10:44:31 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
-        },
-        {
           "title": "BURUNDI - AFRICA / INTERNATIONAL : 04 MAI 2010 [ Bashir Slate Carries Sudan , Angering The West ]",
           "link": "https://burundi-agnews.org/burundi-africa-international-04-mai-2010-bashir-slate-carries-sudan-angering-the-west/",
           "source": "burundi-agnews.org",
@@ -249,12 +384,102 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Aosta Valley Region Signs Agreement to Participate in Expo 2027 Belgrade"
+        },
+        {
+          "title": "Italy-Vietnam Agreement on Food Safety and Public Health",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/26/italy-vietnam-agreement-on-food-safety-and-public-health_44eadc7a-8e30-4fd8-bdf4-1010a89ff243.html",
+          "description": "(ANSA) - ROMA, 26 NOV - As part of Italian Cuisine Week in Vietnam, a workshop titled “Food Safety: Framework and Prospects in Italy and the EU. Implications for Vietnam and Other Exporting Countries” was held today. The workshop, organized by the Italian Embassy in Vietnam at Casa Italia, focused on food safety, control systems, and the traceability of agri-food products, with an emphasis on the European and Vietnamese regulatory frameworks and opportunities for cooperation. Another highlight of the day was the signing of a cooperation agreement between Italy and the Vietnamese platform One H",
+          "pubDate": "Thu, 26 Nov 2026 14:36:29 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Italy-Vietnam Agreement on Food Safety and Public Health"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
       "items": [
+        {
+          "title": "Egitto: Al Sisi chiede un ruolo piu' incisivo del Parlamento arabo nell'affrontare crisi regionali",
+          "link": "https://www.agenzianova.com/a/0/8076593/2026-11-30/egitto-al-sisi-chiede-un-ruolo-piu-incisivo-del-parlamento-arabo-nell-affrontare-crisi-regionali",
+          "description": "30 nov 09:11 - (Agenzia Nova) - Il presidente dell'Egitto, Abdel Fattah al Sisi, ha sollecitato un ruolo piu' incisivo del Parlamento arabo... (Cae)",
+          "pubDate": "2026-11-30T09:11:30+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Egitto: Al Sisi chiede un ruolo piu' incisivo del Parlamento arabo nell'affrontare crisi regionali"
+        },
+        {
+          "title": "Gaza Grifters™ , Inc . announces new initiative :  Please send more money !",
+          "link": "https://www.israelnationalnews.com/news/437429",
+          "source": "israelnationalnews.com",
+          "pubDate": "2026-11-30T06:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Gaza Grifters™ , Inc . announces new initiative :  Please send more money !"
+        },
+        {
+          "title": "The ties that bind : the Australia - PNG relationship - Devpolicy Blog from the Development Policy Centre",
+          "link": "https://devpolicy.org/ties-bind-australia-png-relationship-20170817/",
+          "source": "devpolicy.org",
+          "pubDate": "2026-11-30T04:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The ties that bind : the Australia - PNG relationship - Devpolicy Blog from the Development Policy Centre"
+        },
+        {
+          "title": "dont we believe in  rome  coincidences during a game of roulette ?....",
+          "link": "https://www.yourdemocracy.net.au/drupal/node/62040",
+          "source": "yourdemocracy.net.au",
+          "pubDate": "2026-11-30T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "dont we believe in  rome  coincidences during a game of roulette ?...."
+        },
+        {
+          "title": "Nigerians Are Highest Applicants for Grenada ₦328m Citizenship",
+          "link": "https://allafrica.com/stories/202611300027.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-30T04:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Nigerians Are Highest Applicants for Grenada ₦328m Citizenship"
+        },
+        {
+          "title": "How the world is loosening Hormuz grip on oil  | Peak Oil News and Message Boards",
+          "link": "https://peakoil.com/business/how-the-world-is-loosening-hormuzs-grip-on-oil",
+          "source": "peakoil.com",
+          "pubDate": "2026-11-30T02:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "How the world is loosening Hormuz grip on oil  | Peak Oil News and Message Boards"
+        },
+        {
+          "title": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy",
+          "link": "https://maritime-executive.com/editorials/op-ed-how-africa-can-absorb-the-next-hormuz-style-shock",
+          "source": "maritime-executive.com",
+          "pubDate": "2026-11-30T01:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Op - Ed : How the Hormuz Shutdown Shock Hit Africa Economy"
+        },
+        {
+          "title": "Iran currency hits another record low , and other Mideast news",
+          "link": "https://www.eldoradonews.com/news/2026/nov/29/irans-currency-hits-another-record-low-and-other/",
+          "source": "eldoradonews.com",
+          "pubDate": "2026-11-30T00:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Iran currency hits another record low , and other Mideast news"
+        },
+        {
+          "title": "China opening - up offers antidote to protectionism",
+          "link": "https://tribune.com.pk/story/2643040/chinas-opening-up-offers-antidote-to-protectionism",
+          "source": "tribune.com.pk",
+          "pubDate": "2026-11-30T00:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "China opening - up offers antidote to protectionism"
+        },
         {
           "title": "Why haredi life is the backbone of Jewish continuity",
           "link": "http://www.jpost.com/opinion/article-916065",
@@ -353,87 +578,6 @@
           "lang": "en",
           "description": "",
           "titleIt": "Iran currency hits another record low , and other Mideast news"
-        },
-        {
-          "title": "Iran currency hits another record low , and other Mideast news",
-          "link": "https://lancasteronline.com/news/world/irans-currency-hits-another-record-low-and-other-mideast-news/article_2d6cd439-6170-5962-82f4-dc49e477e5b6.html",
-          "source": "lancasteronline.com",
-          "pubDate": "2026-11-29T17:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Iran currency hits another record low , and other Mideast news"
-        },
-        {
-          "title": "AP News in Brief at 6 : 04 a . m . EST",
-          "link": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-6-04-a-m-est/article_6a8c89dd-c6af-5fdb-9256-3b352ec8ded0.html",
-          "source": "hngnews.com",
-          "pubDate": "2026-11-29T14:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "AP News in Brief at 6 : 04 a . m . EST"
-        },
-        {
-          "title": "Egypt Entrepreneur Awards marks six editions of impact and celebrates winners across nine categories",
-          "link": "https://www.zawya.com/en/press-release/companies-news/egypts-entrepreneur-awards-marks-six-editions-of-impact-and-celebrates-winners-across-nine-categories-2620965",
-          "source": "zawya.com",
-          "pubDate": "2026-11-29T14:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Entrepreneur Awards marks six editions of impact and celebrates winners across nine categories"
-        },
-        {
-          "title": "APO Group - Africa Newsroom / Press release | Islamic Corporation for the Insurance of Investment and Export Credit ( ICIEC ) to Organise the 5th OIC Business Intelligence Centre ( OBIC ) Capacity - Building Programme in Cairo",
-          "link": "https://www.africa-newsroom.com/press/islamic-corporation-for-the-insurance-of-investment-and-export-credit-iciec-to-organise-the-5th-organization-of-islamic-cooperation-oic-business-intelligence-centre-obic-capacitybuilding-programme-in-cairo",
-          "source": "africa-newsroom.com",
-          "pubDate": "2026-11-29T14:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "APO Group - Africa Newsroom / Press release | Islamic Corporation for the Insurance of Investment and Export Credit ( ICIEC ) to Organise the 5th OIC Business Intelligence Centre ( OBIC ) Capacity - Building Programme in Cairo"
-        },
-        {
-          "title": "AP News in Brief at 6 : 04 a . m . EST",
-          "link": "http://www.thegazette.com/news/national/ap-news-in-brief-at-6-04-a-m-est/article_4dbefd65-5438-5de2-8bc3-0a8983b82bbf.html",
-          "source": "thegazette.com",
-          "pubDate": "2026-11-29T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "AP News in Brief at 6 : 04 a . m . EST"
-        },
-        {
-          "title": "GNR Sunday 11 / 29 ☀️ Good News Roundup ☀️ 77 Uplifting Pips !",
-          "link": "https://www.dailykos.com/stories/2026/11/29/800135224/community/gnr-sunday-11-29-%E2%98%80%EF%B8%8F-good-news-roundup-%E2%98%80%EF%B8%8F-77-uplifting-pips-%E2%98%80%EF%B8%8F-poll/",
-          "source": "dailykos.com",
-          "pubDate": "2026-11-29T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "GNR Sunday 11 / 29 ☀️ Good News Roundup ☀️ 77 Uplifting Pips !"
-        },
-        {
-          "title": "Federal lawmakers who died in 2026 : Adebule , Mpigi , others",
-          "link": "https://punchng.com/seven-serving-former-federal-lawmakers-who-died-in-2026/",
-          "source": "punchng.com",
-          "pubDate": "2026-11-29T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Federal lawmakers who died in 2026 : Adebule , Mpigi , others"
-        },
-        {
-          "title": "Turkish top diplomat urges Muslim unity in intl order",
-          "link": "https://www.hurriyetdailynews.com/turkish-top-diplomat-urges-muslim-unity-in-intl-order-229959",
-          "source": "hurriyetdailynews.com",
-          "pubDate": "2026-11-29T12:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Turkish top diplomat urges Muslim unity in intl order"
-        },
-        {
-          "title": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise",
-          "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/why-the-proposed-india-west-asia-europe-trade-route-remains-difficult-to-realise/articleshow/136265824.cms",
-          "source": "economictimes.indiatimes.com",
-          "pubDate": "2026-11-29T12:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "India - Middle East - Europe Economic Corridor : Why the proposed India - West Asia - Europe trade route remains difficult to realise"
         }
       ]
     },
@@ -441,184 +585,22 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'",
-          "link": "https://allafrica.com/stories/202611270280.html",
-          "description": "[Addis Standard] Addis Abeba -- Eritrea has accused Ethiopia of using maritime diplomacy and regional security forums to mask what it described as territorial ambitions in the Horn of Africa, escalating tensions amid renewed disagreements over Ethiopia's pursuit of Red Sea access.",
-          "pubDate": "Fri, 27 Nov 2026 10:44:31 GMT",
+          "title": "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes",
+          "link": "https://allafrica.com/stories/202611300090.html",
+          "description": "[Dabanga] Amsterdam / West Kordofan / Kampala -- Fourteen civilians were killed and others injured in two drone strikes in West Kordofan state on Sunday, according to the Kordofan Observatory, which accused the Susanese Armed Forces (SAF) of carrying out the attacks.",
+          "pubDate": "Mon, 30 Nov 2026 03:00:38 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Eritrea: Eritrea Accuses Ethiopia of Using Maritime Diplomacy to 'Camouflage Its Irredentist Ambitions'"
+          "titleIt": "Sudan: 14 Sudanese Civilians Killed in West Kordofan Drone Strikes"
         },
         {
-          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
-          "link": "https://allafrica.com/stories/202611130515.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-13T18:00:00Z",
+          "title": "Sudan: The Church in the Militia's Line of Fire - Sudan Advisory Board Report Documents 'Rsf Attacks On Churches', Radio Dabanga Cited As a Key Source",
+          "link": "https://allafrica.com/stories/202611300089.html",
+          "description": "[Dabanga] Khartoum / Amsterdam -- A new documentary report by the Advisory Board of Sudan's Transitional Sovereignty Council accuses the Rapid Support Forces (RSF) of attacking and occupying churches, targeting Christians, and using places of worship as military bases. Radio Dabanga is repeatedly cited among the report's important sources, including for its coverage of church occupations and attacks in 2023, and the evacuation of Catholic clergy from Khartoum in 2024.",
+          "pubDate": "Mon, 30 Nov 2026 03:00:37 GMT",
+          "source": "AllAfrica",
           "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
-        },
-        {
-          "title": "Egypt Regions and Provinces Explained",
-          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Regions and Provinces Explained"
-        },
-        {
-          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
-          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-11-12T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
-        },
-        {
-          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
-          "link": "https://allafrica.com/stories/202611100043.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-11-10T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
-        },
-        {
-          "title": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia",
-          "link": "https://www.aljazeera.com/news/2026/11/3/deadly-rsf-drone-strikes-reveal-deep-divisions-between-sudan-and-ethiopia",
-          "source": "aljazeera.com",
-          "pubDate": "2026-11-03T11:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Deadly RSF drone attacks reveal deep divisions between Sudan and Ethiopia"
-        },
-        {
-          "title": "Conflict Should Never Be The First Option : | The Reporter Ethiopia",
-          "link": "https://www.thereporterethiopia.com/53621/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-10-24T08:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Conflict Should Never Be The First Option : | The Reporter Ethiopia"
-        },
-        {
-          "title": "Fighting in Ethiopia and the Risk of Regional Spillover",
-          "link": "https://warontherocks.com/fighting-in-ethiopia-and-the-risk-of-regional-spillover/",
-          "source": "warontherocks.com",
-          "pubDate": "2026-10-21T20:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Fighting in Ethiopia and the Risk of Regional Spillover"
-        },
-        {
-          "title": "Ethiopia Abiy Pushes Nuclear Power Development After Russia Deal",
-          "link": "https://chimpreports.com/ethiopias-abiy-pushes-nuclear-power-development-after-russia-deal/",
-          "source": "chimpreports.com",
-          "pubDate": "2026-10-21T12:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Abiy Pushes Nuclear Power Development After Russia Deal"
-        },
-        {
-          "title": "Yemen war : Why Egypt vow to defend Saudi Arabia is a risky gamble",
-          "link": "https://www.middleeasteye.net/opinion/yemen-war-why-egypts-vow-defend-saudi-arabia-risky-gamble",
-          "source": "middleeasteye.net",
-          "pubDate": "2026-10-20T09:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Yemen war : Why Egypt vow to defend Saudi Arabia is a risky gamble"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.newsday.com/news/nation/ethiopia-tigray-eritrea-abiy-ahmed-nile-t67567",
-          "source": "newsday.com",
-          "pubDate": "2026-10-20T06:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "US Ambassador Urges Ethiopia Talks 19 Oct",
-          "link": "https://www.riotimesonline.com/us-ambassador-ethiopia-massinga-peace-talks-2026/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-10-20T02:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "US Ambassador Urges Ethiopia Talks 19 Oct"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "http://www.sitkasentinel.com/stories/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict,179778",
-          "source": "sitkasentinel.com",
-          "pubDate": "2026-10-19T16:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict :: WRAL . com",
-          "link": "https://www.wral.com/news/ap/18294-a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/",
-          "source": "wral.com",
-          "pubDate": "2026-10-19T15:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict :: WRAL . com"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.thepeterboroughexaminer.com/business/a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/article_800473c7-bbd4-535b-a9c8-31b345bc3e75.html",
-          "source": "thepeterboroughexaminer.com",
-          "pubDate": "2026-10-19T15:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.niagarafallsreview.ca/business/a-look-at-how-ethiopia-s-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict/article_e45aa027-36b8-5163-9ef8-56822c7c6e16.html",
-          "source": "niagarafallsreview.ca",
-          "pubDate": "2026-10-19T15:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "Arab News | A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict",
-          "link": "https://www.arabnews.com/world/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict-3007181",
-          "source": "arabnews.com",
-          "pubDate": "2026-10-19T14:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Arab News | A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict"
-        },
-        {
-          "title": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict – Winnipeg Free Press",
-          "link": "https://www.winnipegfreepress.com/business/2026/10/19/a-look-at-how-ethiopias-wars-sea-ambitions-and-nile-dam-fuel-fears-of-wider-conflict",
-          "source": "winnipegfreepress.com",
-          "pubDate": "2026-10-19T13:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "A look at how Ethiopia wars , sea ambitions and Nile dam fuel fears of wider conflict – Winnipeg Free Press"
-        },
-        {
-          "title": "Who Holds the Valve ? Water , War and the Price of Peace - By Kator Ifyalem",
-          "link": "https://www.opinionnigeria.com/who-holds-the-valve-water-war-and-the-price-of-peace-by-kator-ifyalem/",
-          "source": "opinionnigeria.com",
-          "pubDate": "2026-10-18T14:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Who Holds the Valve ? Water , War and the Price of Peace - By Kator Ifyalem"
-        },
-        {
-          "title": "The Region Real Picture , Without AI Beautification",
-          "link": "https://english.aawsat.com/opinion/5330701-region%E2%80%99s-real-picture-without-ai-beautification",
-          "source": "english.aawsat.com",
-          "pubDate": "2026-10-18T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Region Real Picture , Without AI Beautification"
+          "titleIt": "Sudan: The Church in the Militia's Line of Fire - Sudan Advisory Board Report Documents 'Rsf Attacks On Churches', Radio Dabanga Cited As a Key Source"
         }
       ]
     }
