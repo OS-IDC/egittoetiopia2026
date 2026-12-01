@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:24:41.846Z",
+  "generatedAt": "2026-12-01T16:03:39.385Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
@@ -7,22 +7,31 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam",
-          "link": "https://allafrica.com/stories/202611300197.html",
-          "description": "[Shabelle] Cairo -- Egypt has, for the first time, disclosed details of a diplomatic initiative by Somalia to mediate its longstanding dispute with Ethiopia over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River.",
-          "pubDate": "Mon, 30 Nov 2026 10:13:37 GMT",
+          "title": "Somalia: Kenya Warns of Security Gaps That Could Arise From the Reduction of African Union Forces in Somalia",
+          "link": "https://allafrica.com/stories/202612010444.html",
+          "description": "[Shabelle] Kismaayo -- The Kenya Defence Forces (KDF) have expressed concern regarding potential security risks stemming from the African Union's plan to reduce troop numbers in Somalia. They warned that this move could create security gaps if Somali forces are not prepared to assume security responsibilities.",
+          "pubDate": "Tue, 01 Dec 2026 15:02:29 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam"
+          "titleIt": "Somalia: Kenya Warns of Security Gaps That Could Arise From the Reduction of African Union Forces in Somalia"
         },
         {
-          "title": "Cairo mourns 31 victims of deadly fuel tanker inferno as families bid farewell",
-          "link": "http://www.africanews.com/2026/11/27/cairo-mourns-31-victims-of-deadly-fuel-tanker-inferno-as-families-bid-farewell/",
-          "description": "Grief and shock have gripped Cairo's Waraq district as families and residents gathered to mourn victims of Wednesday's deadly fuel tanker inferno.",
-          "pubDate": "Fri, 27 Nov 2026 19:50:09 +0000",
-          "source": "Africanews",
+          "title": "Somalia: UN Security Council Renews Al-Shabaab Sanctions, Tightens Measures Against Weapons and Financing",
+          "link": "https://allafrica.com/stories/202612010443.html",
+          "description": "[Shabelle] United Nations -- The U.N. Security Council has renewed sanctions against Somalia's Al-Shabaab militant group for another year, strengthening international measures targeting its weapons supplies, financial networks and military capabilities.",
+          "pubDate": "Tue, 01 Dec 2026 15:02:03 GMT",
+          "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Cairo mourns 31 victims of deadly fuel tanker inferno as families bid farewell"
+          "titleIt": "Somalia: UN Security Council Renews Al-Shabaab Sanctions, Tightens Measures Against Weapons and Financing"
+        },
+        {
+          "title": "Egypt: How Egypt Protects The Reputation Of Its Cotton",
+          "link": "https://allafrica.com/stories/202612010373.html",
+          "description": "[Bird Story Agency] From the first grade assigned at a collection centre to the lot number carried through to a finished textile, Egypt keeps a record of its cotton. Those records help determine what farmers are paid, tell mills what yarn they can make and give overseas buyers a way to check the quality and origin of the cotton they receive.",
+          "pubDate": "Tue, 01 Dec 2026 13:32:19 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Egypt: How Egypt Protects The Reputation Of Its Cotton"
         },
         {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
@@ -38,6 +47,51 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "UAE is principal destination for conflict gold, report says",
+          "link": "http://www.africanews.com/2026/12/01/uae-is-principal-destination-for-conflict-gold-report-says/",
+          "description": "The United Arab Emirates remains a key destination for gold smuggled from war zones despite new regulations on the trade imposed by the government after facing international pressure, a new report says.",
+          "pubDate": "Tue, 01 Dec 2026 13:49:09 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "UAE is principal destination for conflict gold, report says"
+        },
+        {
+          "title": "Kenya: Editors Raise Concerns Ahead of 2027 Elections",
+          "link": "https://allafrica.com/stories/202612010262.html",
+          "description": "[allAfrica] Mombasa -- Kenyan newsrooms and democratic institutions need to be better prepared for the 2027 General Election, particularly as political tensions grow and as artificial intelligence poses challenges and concerns over the sustainability and independence of the media mount.",
+          "pubDate": "Tue, 01 Dec 2026 12:11:35 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Editors Raise Concerns Ahead of 2027 Elections"
+        },
+        {
+          "title": "Kenya: Messy Divorce - Why Harambee Stars Head Coach Mccarthy Has Reported FKF to FIFA",
+          "link": "https://allafrica.com/stories/202612010204.html",
+          "description": "[Capital FM] Harambee Stars head coach Benni McCarthy has reportedly taken the Football Kenya Federation (FKF) to the world governing body, Fifa, over non-payment of his salary arrears.",
+          "pubDate": "Tue, 01 Dec 2026 10:07:41 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Messy Divorce - Why Harambee Stars Head Coach Mccarthy Has Reported FKF to FIFA"
+        },
+        {
+          "title": "Kenya: Ruto Leads 2027 Presidential Race With 37pc As Sifuna Emerges Second At 29pc in Infotrak Poll",
+          "link": "https://allafrica.com/stories/202612010189.html",
+          "description": "[Capital FM] Nairobi -- President William Ruto leads the race for the 2027 presidential election with 37 per cent support, according to a new opinion poll by Infotrak.",
+          "pubDate": "Tue, 01 Dec 2026 09:50:36 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Ruto Leads 2027 Presidential Race With 37pc As Sifuna Emerges Second At 29pc in Infotrak Poll"
+        },
+        {
+          "title": "Kenya: Suspected Ebola Case At JKIA Tests Negative, Health Ministry Confirms",
+          "link": "https://allafrica.com/stories/202612010079.html",
+          "description": "[Capital FM] Nairobi -- The Ministry of Health has confirmed that a suspected Ebola case reported at Jomo Kenyatta International Airport (JKIA) tested negative, reassuring the public that Kenya remains free of active Ebola transmission.",
+          "pubDate": "Tue, 01 Dec 2026 06:52:01 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Kenya: Suspected Ebola Case At JKIA Tests Negative, Health Ministry Confirms"
+        },
         {
           "title": "Eni signs final investment decision for major Argentina LNG project",
           "link": "https://www.ansa.it/english/news/2026/11/30/eni-signs-final-investment-decision-for-major-argentina-lng-project_5a2a1d2b-05e7-4662-b797-c0430c68b606.html",
@@ -66,24 +120,6 @@
           "titleIt": "Italian Campaign Against Gender-Based Violence Kicks Off in Kenya"
         },
         {
-          "title": "Kenya: Five-Year-Old Trapped in Nairobi Sewer Spurs Boda-Boda Riders Protest",
-          "link": "https://allafrica.com/stories/202611300349.html",
-          "description": "[Capital FM] Nairobi -- A five-year-old child is feared trapped in a sewer manhole along Mombasa Road after falling into the opening whose cover was reportedly partially open.",
-          "pubDate": "Mon, 30 Nov 2026 13:29:38 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Five-Year-Old Trapped in Nairobi Sewer Spurs Boda-Boda Riders Protest"
-        },
-        {
-          "title": "Kenya: KAM Urges Parliament to Assess Impact of Proposed Tobacco Laws",
-          "link": "https://allafrica.com/stories/202611300342.html",
-          "description": "[Capital FM] Nairobi -- The Kenya Association of Manufacturers (KAM) has urged Parliament to assess the potential impact of proposed tobacco laws on manufacturing, jobs and exports, warning that prohibition-based measures could undermine investor confidence and push businesses into the informal market.",
-          "pubDate": "Mon, 30 Nov 2026 13:28:58 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: KAM Urges Parliament to Assess Impact of Proposed Tobacco Laws"
-        },
-        {
           "title": "Italy Makes Its Debut at the Lamu Cultural Festival in Kenya",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/11/30/italy-makes-its-debut-at-the-lamu-cultural-festival-in-kenya_7d3ae686-61d5-444d-befb-f65c6f2fbf9a.html",
           "description": "(ANSA) - NAIROBI, 30 NOV - Italy participated for the first time in the Lamu Cultural Festival, the most important cultural, traditional, and historical event on Kenya’s coast. Now in its twenty-fourth edition, the Festival offers a three-day program each year featuring art, music, dance, poetry, film, and traditional and popular sports competitions from the archipelago, such as the traditional boat race and the donkey race. Italy, through an initiative of the Embassy and the Italian Cultural Institute in Nairobi, presented a video-mapping show by artist Daniele Spanò titled “The Singing Sails",
@@ -91,24 +127,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Italy Makes Its Debut at the Lamu Cultural Festival in Kenya"
-        },
-        {
-          "title": "Kenya: Mumias Sugar Farmers to Receive Sh484mn Bonuses, Nearly Triple Last Year's Payout",
-          "link": "https://allafrica.com/stories/202611300180.html",
-          "description": "[Capital FM] Kakamega -- Nearly 21,000 sugarcane farmers supplying Mumias Sugar Company are set to receive Sh484 million in bonus payments, almost three times the amount paid out last year.",
-          "pubDate": "Mon, 30 Nov 2026 09:21:31 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Mumias Sugar Farmers to Receive Sh484mn Bonuses, Nearly Triple Last Year's Payout"
-        },
-        {
-          "title": "Kenya: BAT Kenya Warns Proposed Tobacco Laws Could Force Factory Closure",
-          "link": "https://allafrica.com/stories/202611300174.html",
-          "description": "[Capital FM] Nairobi -- British American Tobacco (BAT) Kenya has warned that two proposed laws could force it to close its manufacturing operations in the country, putting thousands of jobs and billions of shillings in exports and tax revenue at risk.",
-          "pubDate": "Mon, 30 Nov 2026 09:19:40 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: BAT Kenya Warns Proposed Tobacco Laws Could Force Factory Closure"
         },
         {
           "title": "As foreign troops withdraw from Somalia, could al-Shabab take over?",
@@ -125,13 +143,49 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam",
-          "link": "https://allafrica.com/stories/202611300197.html",
-          "description": "[Shabelle] Cairo -- Egypt has, for the first time, disclosed details of a diplomatic initiative by Somalia to mediate its longstanding dispute with Ethiopia over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River.",
-          "pubDate": "Mon, 30 Nov 2026 10:13:37 GMT",
+          "title": "At the Italian Embassy in Sweden: A Discussion on the Resilience of European Industry",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/01/at-the-italian-embassy-in-sweden-a-discussion-on-the-resilience-of-european-industry_11a48d64-3cf2-4a47-bd3e-7cb3f2a1b21a.html",
+          "description": "(ANSA) - ROMA, 01 DIC - In a landscape marked by geopolitical uncertainty, evolving value chains, and growing demands for sustainability and technological sovereignty, industrial resilience remains a shared strategic priority for both Italy and Sweden. This topic was discussed in Stockholm during the roundtable discussion “Building a More Resilient European Industry,” organized in collaboration with the Swedish Embassy in Italy. The event, organized with the support of Business Sweden and the ICE Office in Stockholm, brought together Italian companies and institutional stakeholders to discuss ",
+          "pubDate": "Tue, 1 Dec 2026 16:27:16 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "At the Italian Embassy in Sweden: A Discussion on the Resilience of European Industry"
+        },
+        {
+          "title": "In shadow of war, thousands gather in Ethiopia’s Axum for major Orthodox festival",
+          "link": "http://www.africanews.com/2026/12/01/in-shadow-of-war-thousands-gather-in-ethiopias-axum-for-major-orthodox-festival/",
+          "description": "Thousands of Ethiopian Orthodox Christians have gathered in the historic city of Axum to celebrate the annual St. Mary of Zion festival, as the East African nation once again grapples with renewed conflict in its far-northern and volatile Tigray region",
+          "pubDate": "Tue, 01 Dec 2026 15:23:19 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "In shadow of war, thousands gather in Ethiopia’s Axum for major Orthodox festival"
+        },
+        {
+          "title": "The Region of Tuscany Signs an Agreement to Participate in Expo 2027 in Belgrade",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/01/the-region-of-tuscany-signs-an-agreement-to-participate-in-expo-2027-in-belgrade_d49fa2ec-bf93-4cf4-a4b5-a06cb221dd2f.html",
+          "description": "(ANSA) - BELGRADO, 01 DIC - The Commissioner of the Italian Pavilion at Expo 2027 Belgrade, Ambassador to Serbia Luca Gori, and Cristina Manetti, Regional Councilor for Culture, Universities, Gender Equality, and the Right to Happiness for the Region of Tuscany, Cristina Manetti, signed the agreement outlining the terms of the Region’s participation in the International Specialized Exhibition, scheduled to take place in the Serbian capital from May 15 to August 15, 2027. Expo 2027 Belgrade, titled “Playing for Humanity: Sports and Music for All,” will feature the participation of approximately",
+          "pubDate": "Tue, 1 Dec 2026 15:34:52 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "The Region of Tuscany Signs an Agreement to Participate in Expo 2027 in Belgrade"
+        },
+        {
+          "title": "UAE is principal destination for conflict gold, report says",
+          "link": "http://www.africanews.com/2026/12/01/uae-is-principal-destination-for-conflict-gold-report-says/",
+          "description": "The United Arab Emirates remains a key destination for gold smuggled from war zones despite new regulations on the trade imposed by the government after facing international pressure, a new report says.",
+          "pubDate": "Tue, 01 Dec 2026 13:49:09 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "UAE is principal destination for conflict gold, report says"
+        },
+        {
+          "title": "Nigeria: 'I'll Deal With You If You Don't Vote for APC in 2027' - Governor Threatens Residents",
+          "link": "https://allafrica.com/stories/202612010085.html",
+          "description": "[Premium Times] \"Let me tell you, I know how I'll do it. If you think I'm hoping on you, I'm not hoping on you. I know how I'll do it, it will be like a film to you,\" Governor Francis Nwifuru of Ebonyi said, suggesting he could win the election without the support of the Amasiri people.",
+          "pubDate": "Tue, 01 Dec 2026 06:55:52 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam"
+          "titleIt": "Nigeria: 'I'll Deal With You If You Don't Vote for APC in 2027' - Governor Threatens Residents"
         },
         {
           "title": "Ambassador Smimmo Presents His Credentials to the President of Djibouti",
@@ -179,22 +233,13 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Sudan: Darfur Region Governor Calls for Unity and Coordinated Efforts to Liberate the Entire Region",
-          "link": "https://allafrica.com/stories/202611300268.html",
-          "description": "[SNA] Khartoum -- Darfur Region Governor Minni Arko Minawi announced an agreement to establish a Higher Council to oversee the Popular Resistance, chaired by him and comprising the deputy governors of the five Darfur states, as part of efforts to restructure the Popular Resistance and develop its operational mechanisms.",
-          "pubDate": "Mon, 30 Nov 2026 12:37:03 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: Darfur Region Governor Calls for Unity and Coordinated Efforts to Liberate the Entire Region"
-        },
-        {
-          "title": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam",
-          "link": "https://allafrica.com/stories/202611300197.html",
-          "description": "[Shabelle] Cairo -- Egypt has, for the first time, disclosed details of a diplomatic initiative by Somalia to mediate its longstanding dispute with Ethiopia over the Grand Ethiopian Renaissance Dam (GERD) on the Nile River.",
-          "pubDate": "Mon, 30 Nov 2026 10:13:37 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Africa: Egypt Reveals Somalia's Failed Mediation Effort in Dispute With Ethiopia Over Nile Dam"
+          "title": "I fatti del giorno - Africa sub-sahariana (4)",
+          "link": "https://www.agenzianova.com/a/0/8082946/2026-12-01/i-fatti-del-giorno-africa-sub-sahariana-4",
+          "description": "01 dic 17:00 - (Agenzia Nova) - Sud Sudan: delegazione russa di alto livello attesa a Giuba per confermare investimento in Zarubezhneft - Una... (Res)",
+          "pubDate": "2026-12-01T17:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "I fatti del giorno - Africa sub-sahariana (4)"
         }
       ]
     }
