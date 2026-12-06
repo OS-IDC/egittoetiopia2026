@@ -1,11 +1,56 @@
 {
-  "generatedAt": "2026-12-05T21:55:13.126Z",
+  "generatedAt": "2026-12-06T03:16:34.573Z",
   "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Business News: Egitto, ricavi del canale di Suez raddoppiati a novembre",
+          "link": "https://www.agenzianova.com/a/0/8096709/2026-12-06/business-news-egitto-ricavi-del-canale-di-suez-raddoppiati-a-novembre",
+          "description": "06 dic 04:00 - (Agenzia Nova) - I ricavi del canale di Suez sono aumentati del 105 per cento su base annua a novembre, raggiungendo 780 milioni... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto, ricavi del canale di Suez raddoppiati a novembre"
+        },
+        {
+          "title": "Business News: Egitto punta ad aumentare del 19,6 per cento la raffinazione a inizio 2027",
+          "link": "https://www.agenzianova.com/a/0/8096708/2026-12-06/business-news-egitto-punta-ad-aumentare-del-19-6-per-cento-la-raffinazione-a-inizio-2027",
+          "description": "06 dic 04:00 - (Agenzia Nova) - L'Egitto punta ad aumentare del 19,6 per cento su base annua i volumi di greggio lavorati nelle raffinerie... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto punta ad aumentare del 19,6 per cento la raffinazione a inizio 2027"
+        },
+        {
+          "title": "Business News: Egitto-Italia, accordo per quarta rata programma conversione debito da 7 milioni di euro",
+          "link": "https://www.agenzianova.com/a/0/8096705/2026-12-06/business-news-egitto-italia-accordo-per-quarta-rata-programma-conversione-debito-da-7-milioni-di-euro",
+          "description": "06 dic 04:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano, Badr Abdelatty, ha assistito al Cairo alla cerimonia di firma dell'accordo... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto-Italia, accordo per quarta rata programma conversione debito da 7 milioni di euro"
+        },
+        {
+          "title": "Business News: Egitto-Iraq, formato gruppo di lavoro congiunto per cooperazione idrocarburi",
+          "link": "https://www.agenzianova.com/a/0/8096596/2026-12-06/business-news-egitto-iraq-formato-gruppo-di-lavoro-congiunto-per-cooperazione-idrocarburi",
+          "description": "06 dic 02:00 - (Agenzia Nova) - L'Iraq e l'Egitto hanno concordato di formare un gruppo di lavoro tecnico congiunto per esplorare le opportunita'... (Cae)",
+          "pubDate": "2026-12-06T02:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto-Iraq, formato gruppo di lavoro congiunto per cooperazione idrocarburi"
+        },
+        {
+          "title": "Somalia: U.S. Warns Against Easing Arms Embargo On Al-Shabaab in Somalia",
+          "link": "https://allafrica.com/stories/202612030532.html",
+          "description": "[Horn Diplomat] The United States warned on Monday that easing the arms embargo on Al-Shabaab would make Somalia less secure, after the United Nations Security Council adopted a resolution renewing sanctions against the group.",
+          "pubDate": "Thu, 03 Dec 2026 17:43:00 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: U.S. Warns Against Easing Arms Embargo On Al-Shabaab in Somalia"
+        },
         {
           "title": "AI helps African exporters navigate trade rules [Business Africa]",
           "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
@@ -29,6 +74,15 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Business News: Emirati ribadiscono sostegno a piano marocchino per Sahara Occidentale",
+          "link": "https://www.agenzianova.com/a/0/8096618/2026-12-06/business-news-emirati-ribadiscono-sostegno-a-piano-marocchino-per-sahara-occidentale",
+          "description": "06 dic 03:00 - (Agenzia Nova) - Gli Emirati Arabi Uniti hanno ribadito il loro sostegno al piano di autonomia del Marocco per il Sahara occidentale,... (Tut)",
+          "pubDate": "2026-12-06T03:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Emirati ribadiscono sostegno a piano marocchino per Sahara Occidentale"
+        },
         {
           "title": "AI helps African exporters navigate trade rules [Business Africa]",
           "link": "http://www.africanews.com/2026/12/03/ai-helps-african-exporters-navigate-trade-rules-business-africa/",
@@ -166,19 +220,208 @@
       "title": "Fragilità economica egiziana",
       "items": [
         {
-          "title": "A concert in Vietnam marking the 800th anniversary of the death of St. Francis",
-          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/03/a-concert-in-vietnam-marking-the-800th-anniversary-of-the-death-of-st.-francis_5de9c123-d56e-41f4-ad49-09657691fe0e.html",
-          "description": "(ANSA) - ROMA, 03 DIC - The concert “Routes to the East – From Saint Francis to Marco Polo’ concert, organized by the Consulate General of Italy in Ho Chi Minh City in collaboration with the Italian Chamber of Commerce in Vietnam, as part of the initiatives marking the eighth centenary of the death of Saint Francis of Assisi. The concert offered a musical journey from Italy to the East, blending the tradition of Franciscan lauds with the evocative spirit of Marco Polo’s travels; in the 13th century, he also described the lands of the Kingdom of Champa, in what is now central Vietnam. “A journe",
-          "pubDate": "Thu, 3 Dec 2026 14:08:38 +0100",
-          "source": "ANSA English",
+          "title": "Business News: Egitto, ricavi del canale di Suez raddoppiati a novembre",
+          "link": "https://www.agenzianova.com/a/0/8096709/2026-12-06/business-news-egitto-ricavi-del-canale-di-suez-raddoppiati-a-novembre",
+          "description": "06 dic 04:00 - (Agenzia Nova) - I ricavi del canale di Suez sono aumentati del 105 per cento su base annua a novembre, raggiungendo 780 milioni... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto, ricavi del canale di Suez raddoppiati a novembre"
+        },
+        {
+          "title": "Business News: Egitto-Italia, accordo per quarta rata programma conversione debito da 7 milioni di euro",
+          "link": "https://www.agenzianova.com/a/0/8096705/2026-12-06/business-news-egitto-italia-accordo-per-quarta-rata-programma-conversione-debito-da-7-milioni-di-euro",
+          "description": "06 dic 04:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano, Badr Abdelatty, ha assistito al Cairo alla cerimonia di firma dell'accordo... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto-Italia, accordo per quarta rata programma conversione debito da 7 milioni di euro"
+        },
+        {
+          "title": "Beyond Netanyahu : Delusional thinking",
+          "link": "https://www.israelnationalnews.com/news/437838",
+          "source": "israelnationalnews.com",
+          "pubDate": "2026-12-04T06:15:00Z",
           "lang": "en",
-          "titleIt": "A concert in Vietnam marking the 800th anniversary of the death of St. Francis"
+          "description": "",
+          "titleIt": "Beyond Netanyahu : Delusional thinking"
+        },
+        {
+          "title": "Letters for Friday , December 4 , 2026",
+          "link": "https://www.dailygazette.com/hv360/opinion/letters-for-friday-december-4-2026/article_2672e33b-2030-4bab-9043-9d3695cc2450.html",
+          "source": "dailygazette.com",
+          "pubDate": "2026-12-04T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Letters for Friday , December 4 , 2026"
+        },
+        {
+          "title": "USTOA Members Post $26 . 9B in Sales Despite Nearly Flat Passenger Growth",
+          "link": "https://www.travelmarketreport.com/packaged-travel/articles/ustoa-members-post-26-9b-in-sales-despite-nearly-flat-passenger-growth",
+          "source": "travelmarketreport.com",
+          "pubDate": "2026-12-04T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "USTOA Members Post $26 . 9B in Sales Despite Nearly Flat Passenger Growth"
+        },
+        {
+          "title": "Xi Jinping : The Governance of China  holds lessons for Arab world , scholar says",
+          "link": "https://www.prnewswire.com/news-releases/xi-jinping-the-governance-of-china-holds-lessons-for-arab-world-scholar-says-302957508.html",
+          "source": "prnewswire.com",
+          "pubDate": "2026-12-04T02:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Xi Jinping : The Governance of China  holds lessons for Arab world , scholar says"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.baltimorestar.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "baltimorestar.com",
+          "pubDate": "2026-12-04T01:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.sandiegosun.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "sandiegosun.com",
+          "pubDate": "2026-12-03T23:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.massachusettssun.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "massachusettssun.com",
+          "pubDate": "2026-12-03T23:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.haitisun.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "haitisun.com",
+          "pubDate": "2026-12-03T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.floridastatesman.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "floridastatesman.com",
+          "pubDate": "2026-12-03T22:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.chinanationalnews.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "chinanationalnews.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.sydneysun.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "sydneysun.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "Wall Street struggles as stocks close divided Thursday",
+          "link": "http://www.thailandnews.net/news/279482285/wall-street-struggles-as-stocks-close-divided-thursday",
+          "source": "thailandnews.net",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Wall Street struggles as stocks close divided Thursday"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.mainemirror.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "mainemirror.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.clevelandstar.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "clevelandstar.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.milwaukeesun.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "milwaukeesun.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
+        },
+        {
+          "title": "AI Thirst for Water Is Becoming a Threat to Its Expansion",
+          "link": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
+          "source": "oilprice.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "AI Thirst for Water Is Becoming a Threat to Its Expansion"
+        },
+        {
+          "title": "Wall Street struggles as stocks close divided Thursday",
+          "link": "http://www.australiannews.net/news/279482285/wall-street-struggles-as-stocks-close-divided-thursday",
+          "source": "australiannews.net",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Wall Street struggles as stocks close divided Thursday"
+        },
+        {
+          "title": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points",
+          "link": "http://www.srilankasource.com/news/279482285/u-s-stocks-end-mixed-thursday-dow-jones-drops-101-points",
+          "source": "srilankasource.com",
+          "pubDate": "2026-12-03T21:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks end Mixed Thursday , Dow Jones drops 101 points"
         }
       ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "Business News: EgyptAir riprende i voli diretti dal Cairo a Damasco dopo quasi 14 anni",
+          "link": "https://www.agenzianova.com/a/0/8096707/2026-12-06/business-news-egyptair-riprende-i-voli-diretti-dal-cairo-a-damasco-dopo-quasi-14-anni",
+          "description": "06 dic 04:00 - (Agenzia Nova) - La compagnia aerea di bandiera egiziana EgyptAir ha ripreso il 4 dicembre i collegamenti diretti tra il Cairo... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: EgyptAir riprende i voli diretti dal Cairo a Damasco dopo quasi 14 anni"
+        },
+        {
+          "title": "Business News: Egitto-Italia, accordo per quarta rata programma conversione debito da 7 milioni di euro",
+          "link": "https://www.agenzianova.com/a/0/8096705/2026-12-06/business-news-egitto-italia-accordo-per-quarta-rata-programma-conversione-debito-da-7-milioni-di-euro",
+          "description": "06 dic 04:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano, Badr Abdelatty, ha assistito al Cairo alla cerimonia di firma dell'accordo... (Cae)",
+          "pubDate": "2026-12-06T04:00:00+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business News: Egitto-Italia, accordo per quarta rata programma conversione debito da 7 milioni di euro"
+        },
         {
           "title": "Sudan: Drone Strikes Kill Seven Displaced Civilians in Blue Nile and Damage UN Aid Workers' Guest House in South Darfur",
           "link": "https://allafrica.com/stories/202612050099.html",
