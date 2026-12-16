@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-16T05:58:12.907Z",
+  "generatedAt": "2026-12-16T17:14:38.714Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure",
+          "link": "https://allafrica.com/stories/202612160557.html",
+          "description": "[Shabelle] Doha -- Somalia's Minister of Public Works, Reconstruction and Housing, Ayub Ismail Yusuf, has met with Qatar's Minister of Municipality, Abdullah bin Hamad bin Abdullah Al Attiyah, in Doha to discuss strengthening cooperation between the two countries.",
+          "pubDate": "Wed, 16 Dec 2026 14:52:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somalia and Qatar Discuss Cooperation On Housing and Road Infrastructure"
+        },
+        {
+          "title": "Somalia: Uganda Plans to Withdraw All Troops From Somalia By August 2027",
+          "link": "https://allafrica.com/stories/202612160556.html",
+          "description": "[Shabelle] Mogadishu -- Uganda's military chief, Gen. Muhoozi Kainerugaba, has said his country plans to withdraw all its troops from Somalia by August 2027.",
+          "pubDate": "Wed, 16 Dec 2026 14:52:39 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Uganda Plans to Withdraw All Troops From Somalia By August 2027"
+        },
         {
           "title": "Egypt: New Agreements for 45 Technical Schools with Italian Partners",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/egypt-new-agreements-for-45-technical-schools-with-italian-partners_efb66227-746d-463b-9295-a41a2ece8559.html",
@@ -14,24 +32,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Egypt: New Agreements for 45 Technical Schools with Italian Partners"
-        },
-        {
-          "title": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace",
-          "link": "https://allafrica.com/stories/202612150481.html",
-          "description": "[Horn Diplomat] Hargeisa -- Somaliland's civil aviation ministry said on Tuesday that Somali Airlines was barred from flying to or from any airport in Somaliland or operating in its airspace, two days after Somalia relaunched its national carrier in Mogadishu.",
-          "pubDate": "Tue, 15 Dec 2026 13:21:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace"
-        },
-        {
-          "title": "Sudan: War Child's President on Sudan - 'The Most Destroyed Place I Have Ever Seen'",
-          "link": "https://allafrica.com/stories/202612150403.html",
-          "description": "[allAfrica] Monrovia -- Following a three-week trip to Sudan, Samantha Nutt, President of War Child - an international charity that helps children living through armed conflict - described the country as \"the most destroyed place\" she has seen in her three decades of working in war zones. In this interview with allAfrica's Boakai Fofana, she said Khartoum, once a vibrant city like Cairo, full of traffic and markets, is now \"effectively a ghost town\".",
-          "pubDate": "Tue, 15 Dec 2026 12:10:32 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: War Child's President on Sudan - 'The Most Destroyed Place I Have Ever Seen'"
         },
         {
           "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
@@ -147,13 +147,13 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace",
-          "link": "https://allafrica.com/stories/202612150481.html",
-          "description": "[Horn Diplomat] Hargeisa -- Somaliland's civil aviation ministry said on Tuesday that Somali Airlines was barred from flying to or from any airport in Somaliland or operating in its airspace, two days after Somalia relaunched its national carrier in Mogadishu.",
-          "pubDate": "Tue, 15 Dec 2026 13:21:59 GMT",
+          "title": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour",
+          "link": "https://allafrica.com/stories/202612160213.html",
+          "description": "[Capital FM] Nairobi -- President William Ruto is expected back in the country following the conclusion of the two-day G20 Leaders' Summit in Miami, United States, before resuming his 10-day development tour of the Mount Kenya region on Wednesday.",
+          "pubDate": "Wed, 16 Dec 2026 09:15:17 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace"
+          "titleIt": "Kenya: President Ruto Returns From G20 Summit to Resume Mount Kenya Tour"
         },
         {
           "title": "The Italian campaign against gender-based violence has concluded in Kenya",
@@ -181,15 +181,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
-          "link": "http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
-          "description": "The Sudanese army on Monday said drones launched by the paramilitary Rapid Support Forces from Ethiopian territory targeted the country's capital, Khartoum, and injured civilians.",
-          "pubDate": "Mon, 14 Dec 2026 12:17:39 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Sudan army says RSF drone attack targeted Khartoum, injured civilians"
         },
         {
           "title": "Somalia and Qatar Advance Talks on Key Road Projects",
@@ -289,21 +280,84 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "AU Chief Urges African Leaders to Create More Opportunities for Young People"
-        },
-        {
-          "title": "Somalian Government must respect judicial independence and rule of law: UN experts",
-          "link": "https://hornobserver.com/articles/3805/Somalian-Government-must-respect-judicial-independence-and-rule-of-law-UN-experts",
-          "description": "\"We strongly condemn this blatant interference with the independence of the judiciary,\" the experts said. \"The unilateral dismissal of the Chief Justice by Presidential decree did not follow constitutional procedures, including approval by Parliament or a proposal from the Judicial Services Commission. His quick replacement, within days and without following legal procedures, undermines the rule of law.\" The unlawful removal of Chief Justice Ahmed occurred the night before the Supreme Court was due to rule on the constitutionality of recent measures extending the terms of the President and Par",
-          "pubDate": "Fri, 13 Nov 2026 18:24:36 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalian Government must respect judicial independence and rule of law: UN experts"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Dazi: accordi libero scambio Ue-India, Federvini \"ora nuova fase per export vini, spiriti e aceti\"",
+          "link": "https://www.agenzianova.com/a/0/8143801/2026-12-16/dazi-accordi-libero-scambio-ue-india-federvini-ora-nuova-fase-per-export-vini-spiriti-e-aceti",
+          "description": "16 dic 17:52 - (Agenzia Nova) - Federvini esprime soddisfazione per la firma, avvenuta oggi a Bruxelles, dell'accordo di libero scambio tra... (Com)",
+          "pubDate": "2026-12-16T17:52:22+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Dazi: accordi libero scambio Ue-India, Federvini \"ora nuova fase per export vini, spiriti e aceti\""
+        },
+        {
+          "title": "Amb. Bartoli: ‘Italy has invested in a special and strategic partnership with India’",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/amb.-bartoli-italy-has-invested-in-a-special-and-strategic-partnership-with_dc8611d8-4cb5-48e2-84f3-1aeed484193f.html",
+          "description": "(ANSA) - ROMA, 16 DIC - “The Italian government has invested heavily in its relationship with India; since late 2024, the two prime ministers have adopted an action plan for a special and strategic partnership, which means it encompasses all fields.” This is explained by Italy’s Ambassador to India, Antonio Bartoli, who emphasizes that “this obviously ranges from the economy to defense, security, connectivity, the Mediterranean Corridor, energy, science, and innovation.” On this last point, Bartoli cites the example of an upcoming “Italian innovation center in India.” And then there is the iss",
+          "pubDate": "Wed, 16 Dec 2026 17:11:26 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Amb. Bartoli: ‘Italy has invested in a special and strategic partnership with India’"
+        },
+        {
+          "title": "Tajani: “We hope Martina becomes FAO Director-General; we’re committed to it.”",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/tajani-we-hope-martina-becomes-fao-director-general-were-committed-to-it._a8009110-1ec2-45c3-9932-3b5a51c5a011.html",
+          "description": "(ANSA) - ROMA, 16 DIC - “I hope that the FAO’s number two can become number one, given that we strongly support him. We want him as Director-General; we’re committed to this, we’ve already achieved substantial results, and we’ve collected a great many signatures in support, so we hope that Maurizio Martina can be the future leader of the FAO. This is a decision we made regarding the candidacy of Minister Lollobrigida and myself. And it seems to me that this proposal is gaining a great deal of support. We hope it will be enough to win. “We will not give up.” Foreign Minister Antonio Tajani made",
+          "pubDate": "Wed, 16 Dec 2026 16:35:23 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Tajani: “We hope Martina becomes FAO Director-General; we’re committed to it.”"
+        },
+        {
+          "title": "Ambassador Vattani: The strategic partnership between Italy and Japan is a working method",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/ambassador-vattani-the-strategic-partnership-between-italy-and-japan-is-a-working_eca9d7b2-5670-4cd3-9248-bd6b3d06d8b1.html",
+          "description": "(ANSA) - TOKYO, 16 DIC - The Special Strategic Partnership between Italy and Japan “is not merely the definition of a relationship between two nations: it is, in fact, a way of working.” This was stated to ANSA by Italy’s ambassador to Tokyo, Mario Vattani, on the occasion of the 100th anniversary of ICE, celebrated with a reception at the ambassador’s residence, pointing to the “Sistema Italia” as the tool for translating political understanding into concrete opportunities for businesses. Underpinning this approach is the Italy-Japan Action Plan, which identifies the sectors in which the two ",
+          "pubDate": "Wed, 16 Dec 2026 16:01:04 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Ambassador Vattani: The strategic partnership between Italy and Japan is a working method"
+        },
+        {
+          "title": "Ambassador Giacalone: ‘Zimbabwe Offers Great Potential and Opportunities for Italy and Europe’",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/ambassador-giacalone-zimbabwe-offers-great-potential-and-opportunities-for-italy_961a02ca-7883-476f-9b3d-a8dad0385152.html",
+          "description": "(ANSA) - ROMA, 16 DIC - “I believe there is a great deal of potential and many opportunities in Zimbabwe that our country and Europe can better capitalize on.” This was emphasized by Giuseppe Giacalone, Italy’s ambassador to Zimbabwe, on the sidelines of the Conference of Italian Ambassadors at the Farnesina. “In terms of promotion and commercial activity in the broadest sense, the agrifood sector truly offers interesting prospects for collaboration. In September, we hosted a business mission—the first in several years—which launched several pilot projects in this sector, particularly in tomat",
+          "pubDate": "Wed, 16 Dec 2026 14:31:22 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Ambassador Giacalone: ‘Zimbabwe Offers Great Potential and Opportunities for Italy and Europe’"
+        },
+        {
+          "title": "At the Farnesina, the second day of the Conference of Ambassadors",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/16/at-the-farnesina-the-second-day-of-the-conference-of-ambassadors_ea63bd85-7a03-4bfe-af60-28d0285763d8.html",
+          "description": "(ANSA) - ROMA, 16 DIC - Work continues at the Farnesina on the 19th Conference of Italian Ambassadors around the world. Following yesterday’s official opening attended by President of the Republic Sergio Mattarella and Minister Antonio Tajani, today’s session with over 150 heads of Italian diplomatic missions concludes the first phase of the conference, before the delegation moves to Milan for the final two days, dedicated to exports and internationalization. This morning, the spotlight is on European security and bilateral relations, with a special focus on the strategic dialogue between Ital",
+          "pubDate": "Wed, 16 Dec 2026 12:44:38 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "At the Farnesina, the second day of the Conference of Ambassadors"
+        },
+        {
+          "title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
+          "link": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
+          "source": "africa-newsroom.com",
+          "pubDate": "2026-12-16T07:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
+        },
+        {
+          "title": "Ethiopia: Ethiopian Migrants Abused At Every Border",
+          "link": "https://allafrica.com/stories/202612160165.html",
+          "description": "[HRW] Trafficking, Torture, Unlawful Expulsions on 'Eastern Route:' Djibouti, Yemen, Saudi Arabia",
+          "pubDate": "Wed, 16 Dec 2026 06:41:29 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopian Migrants Abused At Every Border"
+        },
         {
           "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
           "link": "https://allafrica.com/stories/202612160131.html",
@@ -314,24 +368,6 @@
           "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
         },
         {
-          "title": "Taiwan: sindaco Taipei invoca dialogo con la Cina, basta tensioni tra forze armate nello Stretto (3)",
-          "link": "https://www.agenzianova.com/a/0/8139824/2026-12-16/taiwan-sindaco-taipei-invoca-dialogo-con-la-cina-basta-tensioni-tra-forze-armate-nello-stretto-3",
-          "description": "16 dic 06:27 - (Agenzia Nova) - Da Pechino, il portavoce dell'Ufficio per gli affari di Taiwan, Chen Binhua, ha ribadito che indipendenza e... (Res)",
-          "pubDate": "2026-12-16T06:27:08+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Taiwan: sindaco Taipei invoca dialogo con la Cina, basta tensioni tra forze armate nello Stretto (3)"
-        },
-        {
-          "title": "Cina-Usa: Xi a Trump, mantenere relazioni costruttive e stabili, rispettando interessi reciproci",
-          "link": "https://www.agenzianova.com/a/0/8139811/2026-12-16/cina-usa-xi-a-trump-mantenere-relazioni-costruttive-e-stabili-rispettando-interessi-reciproci",
-          "description": "16 dic 05:52 - (Agenzia Nova) - Cina e Stati Uniti dovrebbero mantenere un \"rapporto costruttivo, strategico e stabile, rispettare i rispettivi... (Cip)",
-          "pubDate": "2026-12-16T05:52:45+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina-Usa: Xi a Trump, mantenere relazioni costruttive e stabili, rispettando interessi reciproci"
-        },
-        {
           "title": "Amb. Cortese: ‘The Italian community in Brazil is a fantastic foreign policy asset’",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/15/amb.-cortese-the-italian-community-in-brazil-is-a-fantastic-foreign-policy-asset_03c7a790-b39a-4f70-8ef1-b3d1f1510848.html",
           "description": "(ANSA) - ROMA, 15 DIC - “The Italian community in Brazil is a fantastic foreign policy asset.” This was emphasized by Alessandro Cortese, Italy’s ambassador to Brazil, on the sidelines of the Conference of Ambassadors at the Farnesina. “There are 32 million people of Italian descent and one million people with Italian passports. This fosters a climate of goodwill—both from Brazilians toward us and from us toward Brazilians—especially those from the Italian regions. At the same time, it is a source of many opportunities, because when we talk about the EU-Mercosur agreement, there is an audience",
@@ -339,15 +375,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Amb. Cortese: ‘The Italian community in Brazil is a fantastic foreign policy asset’"
-        },
-        {
-          "title": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace",
-          "link": "https://allafrica.com/stories/202612150481.html",
-          "description": "[Horn Diplomat] Hargeisa -- Somaliland's civil aviation ministry said on Tuesday that Somali Airlines was barred from flying to or from any airport in Somaliland or operating in its airspace, two days after Somalia relaunched its national carrier in Mogadishu.",
-          "pubDate": "Tue, 15 Dec 2026 13:21:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somaliland Says Somali Airlines Cannot Use Its Airports or Airspace"
         },
         {
           "title": "Foreign Minister Cassese: ‘Talking about security and defense in Europe also means talking with the UK’",
@@ -395,24 +422,6 @@
           "titleIt": "Iran claims drone attack on air base in Kuwait used by US forces , and other Mideast news – WTOP News"
         },
         {
-          "title": "Nigeria ranked second deadliest conflict-hit country in 2026: report",
-          "link": "http://www.africanews.com/2026/12/14/nigeria-ranked-second-deadliest-conflict-hit-country-in-2026-report/",
-          "description": "Nigeria has emerged as the world's second deadliest conflict-hit country after Ukraine in 2026, according to global conflict monitor ACLED.",
-          "pubDate": "Mon, 14 Dec 2026 15:32:13 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Nigeria ranked second deadliest conflict-hit country in 2026: report"
-        },
-        {
-          "title": "Sudan army says RSF drone attack targeted Khartoum, injured civilians",
-          "link": "http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
-          "description": "The Sudanese army on Monday said drones launched by the paramilitary Rapid Support Forces from Ethiopian territory targeted the country's capital, Khartoum, and injured civilians.",
-          "pubDate": "Mon, 14 Dec 2026 12:17:39 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Sudan army says RSF drone attack targeted Khartoum, injured civilians"
-        },
-        {
           "title": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation",
           "link": "http://www.oklahomastar.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
           "source": "oklahomastar.com",
@@ -456,33 +465,6 @@
           "lang": "en",
           "description": "",
           "titleIt": "World Insights : From APEC to G20 , China vision and actions for global economic cooperation"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
-        },
-        {
-          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
-          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
-          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
-          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
