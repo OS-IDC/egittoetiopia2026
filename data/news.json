@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:04:55.370Z",
+  "generatedAt": "2026-12-17T05:52:04.998Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -165,6 +165,15 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ",
+          "link": "https://allafrica.com/stories/202612170071.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has five journalists imprisoned in connection with their work, including two women, placing the country among sub-Saharan Africa's leading jailers of journalists, according to a new report by the Committee to Protect Journalists (CPJ).",
+          "pubDate": "Thu, 17 Dec 2026 05:10:23 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ"
+        },
+        {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
           "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
@@ -313,6 +322,33 @@
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Ue: il 21 gennaio vertice sul bilancio e sugli aiuti a Kiev, Costa rivendica l'unita' europea al G20 (2)",
+          "link": "https://www.agenzianova.com/a/0/8144684/2026-12-17/ue-il-21-gennaio-vertice-sul-bilancio-e-sugli-aiuti-a-kiev-costa-rivendica-l-unita-europea-al-g20-2",
+          "description": "17 dic 06:38 - (Agenzia Nova) - Il confronto sulle risorse da destinare alle politiche tradizionali dell'Unione e alle nuove priorita' strategiche... (Beb)",
+          "pubDate": "2026-12-17T06:38:50+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Ue: il 21 gennaio vertice sul bilancio e sugli aiuti a Kiev, Costa rivendica l'unita' europea al G20 (2)"
+        },
+        {
+          "title": "East Africa: Eritrea's Freedom - the Missing Key to Peace in the Horn of Africa",
+          "link": "https://allafrica.com/stories/202612170078.html",
+          "description": "[ENA] Eritrea was never destined to be poor. With a strategic Red Sea coastline, proximity to one of Africa's largest markets, and considerable human and natural resources, the country possesses the foundations of economic prosperity. Yet decades of militarization, political repression and hostility toward Ethiopia have squandered this potential.",
+          "pubDate": "Thu, 17 Dec 2026 05:16:18 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "East Africa: Eritrea's Freedom - the Missing Key to Peace in the Horn of Africa"
+        },
+        {
+          "title": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ",
+          "link": "https://allafrica.com/stories/202612170071.html",
+          "description": "[Addis Standard] Addis Abeba -- Ethiopia has five journalists imprisoned in connection with their work, including two women, placing the country among sub-Saharan Africa's leading jailers of journalists, according to a new report by the Committee to Protect Journalists (CPJ).",
+          "pubDate": "Thu, 17 Dec 2026 05:10:23 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Ranks Among Africa's Leading Jailers of Journalists As Five Face Terrorism Charges - CPJ"
+        },
         {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
@@ -465,33 +501,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash"
-        },
-        {
-          "title": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor",
-          "link": "https://hornobserver.com/articles/3815/EU-Signs-30-Million-Deal-to-Modernise-Key-Djibouti-Ethiopia-Road-Corridor",
-          "description": "The agreement was signed by Djibouti's Minister of Economy and Finance, in charge of Industry, Ilyas Moussa Dawaleh, and the European Union Ambassador to Djibouti and the Intergovernmental Authority on Development (IGAD), Denisa-Elena Ionete, during an official ceremony at the Ministry of Economy and Finance. The funding will support the reconstruction and expansion of the RN1 section between Iskoutir and Doudoubalala, transforming the existing road into a dual carriageway with two lanes in each direction. The Djibouti Roads Agency (ADR), which operates under the Ministry of Infrastructure and",
-          "pubDate": "Fri, 11 Dec 2026 00:28:25 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
-        },
-        {
-          "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
-          "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
-          "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
-          "pubDate": "Tue, 24 Nov 2026 15:56:13 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
-        },
-        {
-          "title": "Somalia, Uganda Agree to Step Up Fight Against Al-Shabaab as Troop Withdrawal Begins",
-          "link": "https://hornobserver.com/articles/3811/Somalia-Uganda-Agree-to-Step-Up-Fight-Against-Al-Shabaab-as-Troop-Withdrawal-Begins",
-          "description": "The agreement followed talks between Somali President Hassan Sheikh Mohamud and Ugandan President Yoweri Museveni in Entebbe on Monday, according to a joint statement issued after the meeting. The two leaders called for more offensive operations by Somali forces and the African Union Support and Stabilization Mission in Somalia (AUSSOM). They also urged international partners to provide reliable, long-term funding to help sustain the mission. The talks come at a sensitive time for Somalia's security efforts. Last month, Uganda had begun withdrawing its troops from Somalia following an announce",
-          "pubDate": "Mon, 23 Nov 2026 19:33:44 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia, Uganda Agree to Step Up Fight Against Al-Shabaab as Troop Withdrawal Begins"
         }
       ]
     },
