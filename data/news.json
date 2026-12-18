@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:55:04.040Z",
+  "generatedAt": "2026-12-18T23:44:00.097Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,15 +32,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Five countries first to receive cash from UN loss and damage climate fund"
         },
         {
           "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
@@ -164,6 +155,15 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
+          "link": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
+          "description": "Kenya’s Kakuma refugee camp is one of the largest in the country. Elijah Ajang Bul lived here as a child after fleeing civil war in Sudan. His sister died of cholera and Bul vowed to become a doctor. Returning after years of training, he’s shocked by what he’s found.",
+          "pubDate": "Fri, 18 Dec 2026 18:39:01 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
+        },
         {
           "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
           "link": "https://allafrica.com/stories/202612180310.html",
@@ -334,21 +334,21 @@
           "lang": "en",
           "description": "",
           "titleIt": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd"
-        },
-        {
-          "title": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation",
-          "link": "https://kenya-today.com/report-beijings-diplomatic-leverage-prompts-papua-new-guinea-to-close-taiwan-office-sparking-trade-retaliation-35846/",
-          "source": "kenya-today.com",
-          "pubDate": "2026-11-30T21:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Beijing diplomatic leverage prompts Papua New Guinea to close Taiwan office , sparking trade retaliation"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
+          "link": "https://allafrica.com/stories/202612180442.html",
+          "description": "[State Department] From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Mauritius. The Summit drew four heads of state, 47 ministers from 30 African countries, and executives from 101 U.S. companies and 500 African companies.",
+          "pubDate": "Fri, 18 Dec 2026 19:18:44 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
+        },
         {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
           "link": "https://allafrica.com/stories/202612180397.html",
@@ -413,15 +413,6 @@
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
         },
         {
-          "title": "Five countries first to receive cash from UN loss and damage climate fund",
-          "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "description": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-          "pubDate": "Thu, 17 Dec 2026 16:38:34 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Five countries first to receive cash from UN loss and damage climate fund"
-        },
-        {
           "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
           "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
           "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
@@ -467,6 +458,15 @@
           "titleIt": "MINUSCA reaffirms commitment to peace and stability in Central African Republic"
         },
         {
+          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
+          "link": "https://allafrica.com/stories/202612170109.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
+        },
+        {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
           "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
@@ -485,6 +485,24 @@
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         },
         {
+          "title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
+          "link": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
+          "source": "africa-newsroom.com",
+          "pubDate": "2026-12-16T07:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
+        },
+        {
+          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
+          "link": "https://allafrica.com/stories/202612160131.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-16T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
+        },
+        {
           "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
           "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
           "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
@@ -501,49 +519,12 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
-        },
-        {
-          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
-          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
-          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
-          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
-        },
-        {
-          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
-          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
-          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
-          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": [
-        {
-          "title": "Egitto-Italia: incontro tra ministri Esteri a Berlino, focus su energia, Iran, Libia e Sudan (2)",
-          "link": "https://www.agenzianova.com/a/0/8153750/2026-12-18/egitto-italia-incontro-tra-ministri-esteri-a-berlino-focus-su-energia-iran-libia-e-sudan-2",
-          "description": "18 dic 19:27 - (Agenzia Nova) - Al centro del colloquio vi sono stati anche i principali dossier regionali, a partire dalla crisi iraniana.... (Cae)",
-          "pubDate": "2026-12-18T19:27:12+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto-Italia: incontro tra ministri Esteri a Berlino, focus su energia, Iran, Libia e Sudan (2)"
-        }
-      ]
+      "items": []
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
