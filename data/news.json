@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T23:44:00.097Z",
+  "generatedAt": "2026-12-19T05:11:11.060Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -155,6 +155,15 @@
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
+        },
         {
           "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
           "link": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
@@ -325,15 +334,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
-        },
-        {
-          "title": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd",
-          "link": "https://www.eurasiareview.com/06122026-somalia-a-misunderstood-statecraft-or-misunderstood-federalism-oped/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-12-06T04:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Somalia : A Misunderstood Statecraft Or Misunderstood Federalism ? - OpEd"
         }
       ]
     },
@@ -458,15 +458,6 @@
           "titleIt": "MINUSCA reaffirms commitment to peace and stability in Central African Republic"
         },
         {
-          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
-          "link": "https://allafrica.com/stories/202612170109.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
-        },
-        {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
           "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
@@ -485,24 +476,6 @@
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         },
         {
-          "title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
-          "link": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
-          "source": "africa-newsroom.com",
-          "pubDate": "2026-12-16T07:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
-        },
-        {
-          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-          "link": "https://allafrica.com/stories/202612160131.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-16T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
-        },
-        {
           "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
           "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
           "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
@@ -519,6 +492,33 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
+        },
+        {
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
+        },
+        {
+          "title": "Somali Airlines Reemerges After 35 Years Out of Operation",
+          "link": "https://hornobserver.com/articles/3821/Somali-Airlines-Reemerges-After-35-Years-Out-of-Operation",
+          "description": "The relaunch was marked by the arrival of a Bombardier Dash 8-400 aircraft carrying the national airline's livery at Aden Abdulle International Airport in Mogadishu, signalling a significant step in efforts to restore the country's presence in commercial aviation. Somalia's Minister of Transport and Civil Aviation, Mohamed Farah Nuh, announced the revival initiative, with the programme expected to begin with two aircraft: the Bombardier Dash 8-400 and a Boeing 737-400. The Dash 8-400 is the first aircraft publicly identified as having arrived in Mogadishu under the restoration programme. The d",
+          "pubDate": "Sun, 13 Dec 2026 16:57:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
+        },
+        {
+          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
+          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
+          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
+          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
         }
       ]
     },
