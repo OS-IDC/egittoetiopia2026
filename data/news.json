@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-19T17:03:30.003Z",
+  "generatedAt": "2026-12-19T21:18:21.117Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Somali President Inaugurates Rebuilt 26 June Road in Mogadishu",
+          "link": "https://hornobserver.com/articles/3833/Somali-President-Inaugurates-Rebuilt-26-June-Road-in-Mogadishu",
+          "description": "The road, which plays an important role in connecting communities and facilitating traffic in the capital, was reconstructed under the administration of the Benadir Regional Administration (BRA) as part of broader efforts to improve Mogadishu's urban infrastructure and public facilities. The project includes newly constructed reinforced concrete drainage channels designed to carry rainwater and surface runoff into the Sigale Water Reservoir in Hodan district. The covered drainage structures feature reinforced concrete walls and a durable roof, allowing large volumes of water to flow towards th",
+          "pubDate": "Sat, 19 Dec 2026 22:53:52 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somali President Inaugurates Rebuilt 26 June Road in Mogadishu"
+        },
         {
           "title": "US moves to deport more than 4,400 Somali refugees",
           "link": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees/",
@@ -158,15 +167,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash"
-        },
-        {
-          "title": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations",
-          "link": "https://hornobserver.com/articles/3813/Somalia-Says-More-Than-285-Al-Shabaab-Fighters-Killed-in-Recent-Military-Operations",
-          "description": "According SONNA, the operations took place in Bay, Middle Shabelle, Lower Shabelle and Hiiraan, involving the Somali National Army's elite Danab commandos and other military units, backed by airstrikes from international partners. The government said several of those killed were longtime Al-Shabaab members who held key positions within the group's military leadership, including commanders responsible for major attacks, intelligence gathering and heavy weapons. Among them was Isaaq Aden Madgab, widely known as Isaaq Ukurow, who was reportedly killed during operations around Deynuunaay in Bay re",
-          "pubDate": "Tue, 24 Nov 2026 15:56:13 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Says More Than 285 Al-Shabaab Fighters Killed in Recent Military Operations"
         }
       ]
     },
@@ -359,6 +359,15 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Business news: Giappone: accordo per la riapertura a inizio 2027 dell'export di prosciutto crudo italiano",
+          "link": "https://www.agenzianova.com/a/0/8151152/2026-12-19/business-news-giappone-accordo-per-la-riapertura-a-inizio-2027-dell-export-di-prosciutto-crudo-italiano",
+          "description": "19 dic 22:00 - (Agenzia Nova) - Su impulso della presidente del Consiglio Giorgia Meloni e della prima ministra del Giappone Sanae Takaichi,... (Com)",
+          "pubDate": "2026-12-19T22:00:15+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Business news: Giappone: accordo per la riapertura a inizio 2027 dell'export di prosciutto crudo italiano"
+        },
+        {
           "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
           "link": "https://allafrica.com/stories/202612180442.html",
           "description": "[State Department] From December 6 to 9, more than 2,600 U.S. and African public- and private-sector leaders gathered in Port Louis, Mauritius, for the 18th U.S.-Africa Business Summit, co-hosted by the Corporate Council on Africa and the Government of Mauritius. The Summit drew four heads of state, 47 ministers from 30 African countries, and executives from 101 U.S. companies and 500 African companies.",
@@ -366,6 +375,15 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit"
+        },
+        {
+          "title": "Africa: They Need a Runway",
+          "link": "https://allafrica.com/stories/202612180416.html",
+          "description": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm, World Knits, will receive USD 95 million in upgrades and a 100 MW solar installation. A Mauritian lender, Loinette Capital, secured USD 20 million to finance equipment for SMEs across Africa.",
+          "pubDate": "Fri, 18 Dec 2026 16:20:11 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: They Need a Runway"
         },
         {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
@@ -402,15 +420,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’"
-        },
-        {
-          "title": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise",
-          "link": "https://allafrica.com/stories/202612180133.html",
-          "description": "[Nyasa Times] Malawi has not signed any agreement with Zimbabwe to buy 800,000 litres of fuel a day, Energy Minister Jean Mathanga has said. Talks are at an early stage, focused on securing access to Zimbabwe's fuel importation system.",
-          "pubDate": "Fri, 18 Dec 2026 06:21:01 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Malawi: Chaponda Stays Silent As Mathanga Contradicts Zimbabwe Fuel Promise"
         },
         {
           "title": "Russian-Linked Military Base Attacked in Mali's Gao",
@@ -528,21 +537,193 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
-        },
-        {
-          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
-          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
-          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
-          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "Egitto: Banca africana di sviluppo approva prestito per rafforzare resilienza economica",
+          "link": "https://www.agenzianova.com/a/0/8155042/2026-12-19/egitto-banca-africana-di-sviluppo-approva-prestito-per-rafforzare-resilienza-economica",
+          "description": "19 dic 18:31 - (Agenzia Nova) - Il Consiglio di amministrazione del Gruppo della Banca africana di sviluppo (AfDB) ha approvato un prestito... (Cae)",
+          "pubDate": "2026-12-19T18:31:03+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Egitto: Banca africana di sviluppo approva prestito per rafforzare resilienza economica"
+        },
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
+        {
+          "title": "15 of the best last - minute holidays for winter sun",
+          "link": "https://www.aol.com/articles/15-best-last-minute-holidays-081409000.html",
+          "source": "aol.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "15 of the best last - minute holidays for winter sun"
+        },
+        {
+          "title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
+          "link": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
+          "source": "kvia.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?"
+        },
+        {
+          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
+          "link": "https://allafrica.com/stories/202612170109.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
+        },
+        {
+          "title": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong",
+          "link": "http://www.newzealandstar.com/news/279508188/china-supports-aalco-role-in-global-governance-calls-for-stronger-asia-africa-cooperation-chinese-envoy-to-india-feihong",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-16T21:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong"
+        },
+        {
+          "title": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session",
+          "link": "http://www.greekherald.com/news/279506744/chinese-ambassador-to-india-xu-feihong-joins-asian-african-legal-consultative-organization-64th-session",
+          "source": "greekherald.com",
+          "pubDate": "2026-12-16T07:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session"
+        },
+        {
+          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
+          "link": "https://allafrica.com/stories/202612160131.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-16T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
+        },
+        {
+          "title": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria",
+          "link": "https://thesun.ng/phycon-2026-attracts-over-6000-youths-awards-scholarships-grants/",
+          "source": "thesun.ng",
+          "pubDate": "2026-12-14T17:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria"
+        },
+        {
+          "title": "Egypt Plans US$50 Million Battery Factory",
+          "link": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-14T17:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Plans US$50 Million Battery Factory"
+        },
+        {
+          "title": "Race for Next UN Secretary - General and Battle for its Future",
+          "link": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
+          "source": "thenewsnigeria.com.ng",
+          "pubDate": "2026-12-13T16:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Race for Next UN Secretary - General and Battle for its Future"
+        },
+        {
+          "title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
+          "link": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
+          "source": "eurasiareview.com",
+          "pubDate": "2026-12-13T03:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Who Owns The Riches Beneath The Oceans ? - Analysis"
+        },
+        {
+          "title": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )",
+          "link": "http://www.businessghana.com/site/news/general/361188/Powering-Africa%E2%80%99s-Industrial-Transformation-Through-Partnership-(By-Ayman-Elzoghby)",
+          "source": "businessghana.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )"
+        },
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "link": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "clevelandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
+        },
+        {
+          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+          "link": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
+        },
+        {
+          "title": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage",
+          "link": "http://www.myanmarnews.net/news/279493679/dharohar-india-first-national-museum-of-customs-and-gst-in-goa-showcases-centuries-of-trade-taxation-and-heritage",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage"
+        },
+        {
+          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
+          "link": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
+          "source": "newzealandstar.com",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
+        },
+        {
+          "title": "Rebound on Wall Street dampened by Fed rate hike",
+          "link": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+          "source": "australiannews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+        },
+        {
+          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+          "link": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
+        },
+        {
+          "title": "Rebound on Wall Street dampened by Fed rate hike",
+          "link": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
+          "source": "myanmarnews.net",
+          "pubDate": "2026-12-09T23:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
