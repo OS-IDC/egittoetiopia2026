@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:10:07.282Z",
+  "generatedAt": "2026-12-20T14:33:47.677Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -174,11 +174,20 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
+          "link": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
+          "description": "Military reinforcements from the Sudan Shield Forces arrived in Gedaref on Saturday days after a reported RSF drone strike on the city on the border with Ethiopia.",
+          "pubDate": "Sun, 20 Dec 2026 09:25:33 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike"
+        },
+        {
           "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
           "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
           "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
           "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
-          "source": "BBC World",
+          "source": "BBC Africa",
           "lang": "en",
           "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
         },
@@ -201,6 +210,24 @@
           "titleIt": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp"
         },
         {
+          "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
+          "link": "https://allafrica.com/stories/202612180407.html",
+          "description": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to compete globally, Mouloud Khelif, Advisor to Algeria's Ministry of Knowledge Economy, Start-ups and Micro-Enterprises, has said.",
+          "pubDate": "Fri, 18 Dec 2026 15:52:09 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official"
+        },
+        {
+          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
+          "link": "https://allafrica.com/stories/202612180405.html",
+          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
+          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
+        },
+        {
           "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
           "link": "https://allafrica.com/stories/202612180310.html",
           "description": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's Southwest State.",
@@ -217,15 +244,6 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?"
-        },
-        {
-          "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
-          "link": "https://allafrica.com/stories/202612180227.html",
-          "description": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race, with 68% support. But Infotrak's poll verification tool flagged it as fake, and we found no record of the poll.",
-          "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak"
         },
         {
           "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
@@ -334,30 +352,21 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
-        },
-        {
-          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
-          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
-          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
-          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
-        },
-        {
-          "title": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash",
-          "link": "https://hornobserver.com/articles/3816/Somalia-Loses-13-Lives-in-Fatal-Bell-412-Helicopter-Crash",
-          "description": "The aircraft, registered as SAF-348, departed Baidoa Airport at 4:10 p.m. East Africa Time (EAT), according to the Somali Civil Aviation Authority (SCAA). Its destination was the Somali capital, where the helicopter was expected to complete its journey. The aviation authority said the pilot contacted air traffic control during the flight and reported an engine-related technical malfunction. Communication with the aircraft was lost at approximately 4:20 p.m., just 10 minutes after take-off. The helicopter subsequently went down in an area east of Baidoa. The Ministry of Defence confirmed that n",
-          "pubDate": "Fri, 11 Dec 2026 23:18:15 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Loses 13 Lives in Fatal Bell 412 Helicopter Crash"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
+        {
+          "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
+          "link": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
+          "description": "Military reinforcements from the Sudan Shield Forces arrived in Gedaref on Saturday days after a reported RSF drone strike on the city on the border with Ethiopia.",
+          "pubDate": "Sun, 20 Dec 2026 09:25:33 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike"
+        },
         {
           "title": "Africa: U.S. Announces $5.9 Billion in Commercial Deals and Commitments at U.S.-Africa Business Summit",
           "link": "https://allafrica.com/stories/202612180442.html",
@@ -375,6 +384,15 @@
           "source": "AllAfrica",
           "lang": "en",
           "titleIt": "Africa: They Need a Runway"
+        },
+        {
+          "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
+          "link": "https://allafrica.com/stories/202612180405.html",
+          "description": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying opportunities in trade, distribution, local partnerships and manufacturing.",
+          "pubDate": "Fri, 18 Dec 2026 15:51:17 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia"
         },
         {
           "title": "Rwanda: First Migrants Rejected By Group of EU Countries to Arrive in Rwanda By Mid-2027",
@@ -519,29 +537,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali Airlines Reemerges After 35 Years Out of Operation"
-        },
-        {
-          "title": "Somali President Taps Ahmed Fiqi as National Security Adviser",
-          "link": "https://hornobserver.com/articles/3820/Somali-President-Taps-Ahmed-Fiqi-as-National-Security-Adviser",
-          "description": "The presidency said the appointment was intended to reinforce strategic security advice, improve cooperation among government security institutions and accelerate efforts to safeguard Somalia's stability, sovereignty and territorial integrity. President Hassan Sheikh urged Ahmed Fiqi to use his extensive experience in public service to fulfil his new responsibilities with professionalism and accountability. He specifically emphasized strengthening coordination among security agencies and developing a comprehensive national security strategy capable of supporting lasting peace. Fiqi brings expe",
-          "pubDate": "Sun, 13 Dec 2026 12:40:38 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
-        },
-        {
-          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
-          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
-          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
-          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
+      "items": []
+    },
+    "gerd-opacity": {
+      "title": "Opacità sui rilasci GERD",
       "items": [
         {
           "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
@@ -552,182 +556,6 @@
           "description": "",
           "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
         },
-        {
-          "title": "15 of the best last - minute holidays for winter sun",
-          "link": "https://www.aol.com/articles/15-best-last-minute-holidays-081409000.html",
-          "source": "aol.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "15 of the best last - minute holidays for winter sun"
-        },
-        {
-          "title": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?",
-          "link": "https://kvia.com/news/us-world/cnn-world/2026/12/16/following-the-netanyahu-era-israels-new-government-is-hoping-to-reset-its-global-image-will-it-work/",
-          "source": "kvia.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Following the Netanyahu era , Israel new government is hoping to reset its global image . Will it work ?"
-        },
-        {
-          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
-          "link": "https://allafrica.com/stories/202612170109.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-17T10:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
-        },
-        {
-          "title": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong",
-          "link": "http://www.newzealandstar.com/news/279508188/china-supports-aalco-role-in-global-governance-calls-for-stronger-asia-africa-cooperation-chinese-envoy-to-india-feihong",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-16T21:15:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "China supports AALCO role in global governance , calls for stronger Asia - Africa cooperation : Chinese envoy to India Feihong"
-        },
-        {
-          "title": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session",
-          "link": "http://www.greekherald.com/news/279506744/chinese-ambassador-to-india-xu-feihong-joins-asian-african-legal-consultative-organization-64th-session",
-          "source": "greekherald.com",
-          "pubDate": "2026-12-16T07:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Chinese Ambassador to India Xu Feihong joins Asian - African Legal Consultative Organization 64th session"
-        },
-        {
-          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
-          "link": "https://allafrica.com/stories/202612160131.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-16T05:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
-        },
-        {
-          "title": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria",
-          "link": "https://thesun.ng/phycon-2026-attracts-over-6000-youths-awards-scholarships-grants/",
-          "source": "thesun.ng",
-          "pubDate": "2026-12-14T17:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "PHYCON 2026 attracts over 6 , 000 youths , awards scholarships , grants – The Sun Nigeria"
-        },
-        {
-          "title": "Egypt Plans US$50 Million Battery Factory",
-          "link": "https://www.riotimesonline.com/egypt-sokhna-battery-factory-50-million/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-14T17:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Egypt Plans US$50 Million Battery Factory"
-        },
-        {
-          "title": "Race for Next UN Secretary - General and Battle for its Future",
-          "link": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
-          "source": "thenewsnigeria.com.ng",
-          "pubDate": "2026-12-13T16:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Race for Next UN Secretary - General and Battle for its Future"
-        },
-        {
-          "title": "Who Owns The Riches Beneath The Oceans ? - Analysis",
-          "link": "https://www.eurasiareview.com/13122026-who-owns-the-riches-beneath-the-oceans-analysis/",
-          "source": "eurasiareview.com",
-          "pubDate": "2026-12-13T03:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Who Owns The Riches Beneath The Oceans ? - Analysis"
-        },
-        {
-          "title": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )",
-          "link": "http://www.businessghana.com/site/news/general/361188/Powering-Africa%E2%80%99s-Industrial-Transformation-Through-Partnership-(By-Ayman-Elzoghby)",
-          "source": "businessghana.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Powering Africa Industrial Transformation Through Partnership ( By Ayman Elzoghby )"
-        },
-        {
-          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "link": "http://www.clevelandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "source": "clevelandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
-        },
-        {
-          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
-          "link": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
-        },
-        {
-          "title": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage",
-          "link": "http://www.myanmarnews.net/news/279493679/dharohar-india-first-national-museum-of-customs-and-gst-in-goa-showcases-centuries-of-trade-taxation-and-heritage",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Dharohar : India first National Museum of Customs and GST in Goa showcases centuries of trade , taxation and heritage"
-        },
-        {
-          "title": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
-          "link": "http://www.newzealandstar.com/news/279493569/u-s-stocks-volatile-but-end-flat-to-slightly-higher-on-fomc-interest-rates-move",
-          "source": "newzealandstar.com",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "link": "http://www.australiannews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "source": "australiannews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
-        },
-        {
-          "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
-          "link": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market"
-        },
-        {
-          "title": "Rebound on Wall Street dampened by Fed rate hike",
-          "link": "http://www.myanmarnews.net/news/279493569/rebound-on-wall-street-dampened-by-fed-rate-hike",
-          "source": "myanmarnews.net",
-          "pubDate": "2026-12-09T23:45:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Rebound on Wall Street dampened by Fed rate hike"
-        },
-        {
-          "title": "Mozambique Court Denies Scholar Expert Role",
-          "link": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Mozambique Court Denies Scholar Expert Role"
-        }
-      ]
-    },
-    "gerd-opacity": {
-      "title": "Opacità sui rilasci GERD",
-      "items": [
         {
           "title": "Egypt signs deal with US-backed Board of Peace to train Gaza police",
           "link": "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
@@ -772,6 +600,51 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "EU Signs €30 Million Deal to Modernise Key Djibouti-Ethiopia Road Corridor"
+        },
+        {
+          "title": "Foreign Boats Face Trade Ban in Ethiopia",
+          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
+        },
+        {
+          "title": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary",
+          "link": "https://allafrica.com/stories/202611130515.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-13T18:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Green Legacy Showcases Commitment to Global Climate Action - Pmo Press Secretary"
+        },
+        {
+          "title": "Egypt Regions and Provinces Explained",
+          "link": "https://www.riotimesonline.com/egypt-regions-provinces-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt Regions and Provinces Explained"
+        },
+        {
+          "title": "Ethiopia in Africa , Its Role , Weight and Alliances",
+          "link": "https://www.riotimesonline.com/ethiopia-role-in-africa-explained-2026/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-11-12T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in Africa , Its Role , Weight and Alliances"
+        },
+        {
+          "title": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia",
+          "link": "https://allafrica.com/stories/202611100043.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-11-10T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan : Proxy Politics and Border Clashes - an Escalating Crisis Between Sudan and Ethiopia"
         }
       ]
     }
