@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:39:34.040Z",
+  "generatedAt": "2026-12-21T15:15:49.788Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -7,22 +7,31 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Somalia: Somalia Warns of Foreign-Backed Efforts to Undermine National Army and Security Institutions",
-          "link": "https://allafrica.com/stories/202612210148.html",
-          "description": "[Shabelle] Mogadishu, Somalia -- The Federal Government of Somalia is closely monitoring hostile activities and plans being orchestrated from outside the country, targeting national security institutions, particularly the Somali National Army.",
-          "pubDate": "Mon, 21 Dec 2026 05:30:16 GMT",
-          "source": "AllAfrica",
+          "title": "Music icon Mohamed Mounir, who revolutionised Egyptian pop, dies at 72",
+          "link": "http://www.africanews.com/2026/12/21/music-icon-mohamed-mounir-who-revolutionised-egyptian-pop-dies-at-72/",
+          "description": "Egyptian music legend Mohamed Mounir has died at the age of 72, leaving behind a legacy that spanned generations and crossed borders.",
+          "pubDate": "Mon, 21 Dec 2026 12:12:16 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Somalia: Somalia Warns of Foreign-Backed Efforts to Undermine National Army and Security Institutions"
+          "titleIt": "Music icon Mohamed Mounir, who revolutionised Egyptian pop, dies at 72"
         },
         {
-          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
-          "link": "https://allafrica.com/stories/202612210127.html",
-          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
-          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
+          "title": "Somalia: Somali President Says Security Forces Have Made Progress in Improving National Security",
+          "link": "https://allafrica.com/stories/202612210500.html",
+          "description": "[Shabelle] Mogadishu -- Somali President Hassan Sheikh Mohamud said the country's security agencies had made progress in improving national security, highlighting government efforts to strengthen and develop the country's security institutions.",
+          "pubDate": "Mon, 21 Dec 2026 11:39:33 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+          "titleIt": "Somalia: Somali President Says Security Forces Have Made Progress in Improving National Security"
+        },
+        {
+          "title": "Sudan: Sudan and Egypt Sign MOU On Technical Cooperation in Civil Aviation",
+          "link": "https://allafrica.com/stories/202612210455.html",
+          "description": "[SNA] Khartoum, (SUNA) - The Sudanese Civil Aviation Authority and the Egyptian Civil Aviation Authority on Sunday, signed a memorandum of understanding (MoU) on technical cooperation aimed at supporting efforts to rehabilitate and develop Sudan's civil aviation sector and strengthen its technical, operational and regulatory capabilities in accordance with international standards.",
+          "pubDate": "Mon, 21 Dec 2026 11:13:27 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Sudan and Egypt Sign MOU On Technical Cooperation in Civil Aviation"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -176,15 +185,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
-        },
-        {
-          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
-          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
-          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
-          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
@@ -192,13 +192,22 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
-          "link": "https://allafrica.com/stories/202612210127.html",
-          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
-          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
-          "source": "AllAfrica",
+          "title": "Female genital cutting shows signs of resurgence in Kenya",
+          "link": "http://www.africanews.com/2026/12/21/female-genital-cutting-shows-signs-of-resurgence-in-kenya/",
+          "description": "A global fight against female genital mutilation is losing ground as donor funding dries up. NGOs warn the cuts have dealt a major blow, particularly following the shutdown of USAID.",
+          "pubDate": "Mon, 21 Dec 2026 13:36:51 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
+          "titleIt": "Female genital cutting shows signs of resurgence in Kenya"
+        },
+        {
+          "title": "Kenyan aviation workers suspend strike notice until January",
+          "link": "http://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
+          "description": "Aviation workers in Kenya have suspended a previously issued strike notice until January 8, following an agreement to pursue negotiations with management over several labour disputes.",
+          "pubDate": "Mon, 21 Dec 2026 10:14:09 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Kenyan aviation workers suspend strike notice until January"
         },
         {
           "title": "Somalia: Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
@@ -280,15 +289,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Somalia denounces UAE's appointment of new envoy to Somaliland",
-          "link": "http://www.africanews.com/2026/12/17/somalia-denounces-uaes-appointment-of-new-envoy-to-somaliland/",
-          "description": "Somalia condemned on Thursday the appointment of a new United Arab Emirates representative to the breakaway region of Somaliland, calling it a \"flagrant violation\" of its sovereignty.",
-          "pubDate": "Thu, 17 Dec 2026 18:39:01 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Somalia denounces UAE's appointment of new envoy to Somaliland"
         },
         {
           "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
@@ -377,58 +377,13 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Nigeria: EFCC Takes Achimugu's Frozen Bank Accounts Dispute to Supreme Court",
-          "link": "https://allafrica.com/stories/202612210145.html",
-          "description": "[Premium Times] The case involves an interim order of the Federal High Court in Port Harcourt freezing 124 bank accounts belonging to Ms Achimugu and some companies linked to her.",
-          "pubDate": "Mon, 21 Dec 2026 05:28:13 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Nigeria: EFCC Takes Achimugu's Frozen Bank Accounts Dispute to Supreme Court"
-        },
-        {
-          "title": "Sudan: International Expert - Ambitions to Control Red Sea and Sudan's Resources Among Motives for Targeting Sudanese State",
-          "link": "https://allafrica.com/stories/202612210146.html",
-          "description": "[SNA] Khartoum, (SUNA) - International expert and investigator Dr. Ahmed Al-Tom Salem, Director of the Euro-African Centre for Research Development and a specialist in international law, migration and asylum, said regional and international ambitions over Sudan's strategic location, resources and seaports were among the factors behind efforts to target the Sudanese state.",
-          "pubDate": "Mon, 21 Dec 2026 05:28:13 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: International Expert - Ambitions to Control Red Sea and Sudan's Resources Among Motives for Targeting Sudanese State"
-        },
-        {
-          "title": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program",
-          "link": "https://allafrica.com/stories/202612210127.html",
-          "description": "[Shabelle] Washington -- U.S. Homeland Security Secretary Markwayne Mullin has announced steps to begin deportation proceedings against more than 4,440 Somali refugees living in the United States who have not obtained permanent residency, commonly known as a Green Card.",
-          "pubDate": "Mon, 21 Dec 2026 05:21:35 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: U.S. Moves to Deport More Than 4,440 Somali Refugees, Ends TPS Program"
-        },
-        {
-          "title": "Cina-Uzbekistan: Wang Yi, pronti ad ampliare cooperazione nella lotta al terrorismo (3)",
-          "link": "https://www.agenzianova.com/a/0/8156060/2026-12-21/cina-uzbekistan-wang-yi-pronti-ad-ampliare-cooperazione-nella-lotta-al-terrorismo-3",
-          "description": "21 dic 05:20 - (Agenzia Nova) - Da parte sua, Saidov ha definito la Cina \"un'amica e un partner strategico\" dell'Uzbekistan, ribadendo l'adesione... (Cip)",
-          "pubDate": "2026-12-21T05:20:33+01:00",
+          "title": "Speciale infrastrutture: Cina-Kirghizistan, Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027",
+          "link": "https://www.agenzianova.com/a/0/8157870/2026-12-21/speciale-infrastrutture-cina-kirghizistan-wang-yi-promuovere-cooperazione-strategica-e-progetti-infrastrutturali-nel-2027",
+          "description": "21 dic 16:15 - (Agenzia Nova) - Rafforzare la cooperazione strategica, accelerare i progetti infrastrutturali e consolidare i rapporti politici... (Cip)",
+          "pubDate": "2026-12-21T16:15:00+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Cina-Uzbekistan: Wang Yi, pronti ad ampliare cooperazione nella lotta al terrorismo (3)"
-        },
-        {
-          "title": "Cina-Kazakistan: Wang Yi, rafforzare il partenariato strategico e la cooperazione economica (3)",
-          "link": "https://www.agenzianova.com/a/0/8156056/2026-12-21/cina-kazakistan-wang-yi-rafforzare-il-partenariato-strategico-e-la-cooperazione-economica-3",
-          "description": "21 dic 05:14 - (Agenzia Nova) - Da parte sua, Tileuberdi ha definito la Cina \"un vicino amichevole permanente e un partner importante\" per... (Cip)",
-          "pubDate": "2026-12-21T05:14:31+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina-Kazakistan: Wang Yi, rafforzare il partenariato strategico e la cooperazione economica (3)"
-        },
-        {
-          "title": "Cina-Kirghizistan: Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027",
-          "link": "https://www.agenzianova.com/a/0/8156051/2026-12-21/cina-kirghizistan-wang-yi-promuovere-cooperazione-strategica-e-progetti-infrastrutturali-nel-2027",
-          "description": "21 dic 04:51 - (Agenzia Nova) - Rafforzare la cooperazione strategica, accelerare i progetti infrastrutturali e consolidare i rapporti politici... (Cip)",
-          "pubDate": "2026-12-21T04:51:57+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Cina-Kirghizistan: Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027"
+          "titleIt": "Speciale infrastrutture: Cina-Kirghizistan, Wang Yi, promuovere cooperazione strategica e progetti infrastrutturali nel 2027"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -438,6 +393,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Laftagareen's Forces Take Over Wajid in Southwest Somalia"
+        },
+        {
+          "title": "Drum - Tidbit - Post Courier",
+          "link": "https://www.postcourier.com.pg/drum21-12-26/",
+          "source": "postcourier.com.pg",
+          "pubDate": "2026-12-20T17:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Drum - Tidbit - Post Courier"
         },
         {
           "title": "EUCAP Trains Somali Officials in Maritime Law Enforcement",
@@ -465,6 +429,24 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike"
+        },
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
+        {
+          "title": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy",
+          "link": "https://www.thereporterethiopia.com/54103/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopian Logistics Transformation And Regional Integration : Beyond Infrastructure Toward A Connectivity - Driven Regional Economy"
         },
         {
           "title": "Varricchio: ‘AI and Microchips Are a New Battleground—We Need Rules’",
@@ -530,6 +512,15 @@
           "titleIt": "Tajani Signs Memorandum of Understanding with Confapi on Training and the Internationalization of SMEs"
         },
         {
+          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
+          "link": "https://allafrica.com/stories/202612170109.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-17T10:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict"
+        },
+        {
           "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
           "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
           "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
@@ -548,13 +539,22 @@
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         },
         {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
+          "title": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border",
+          "link": "https://www.africa-newsroom.com/press/ethiopian-migrants-abused-at-every-border",
+          "source": "africa-newsroom.com",
+          "pubDate": "2026-12-16T07:30:00Z",
           "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
+          "description": "",
+          "titleIt": "APO Group - Africa Newsroom / Press release | Ethiopian Migrants Abused at Every Border"
+        },
+        {
+          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
+          "link": "https://allafrica.com/stories/202612160131.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-16T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance"
         }
       ]
     },
@@ -565,15 +565,6 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
-        {
-          "title": "Uganda: Kayunga Farmers to Benefit From Solar-Powered Irrigation, Regenerative Agriculture Programme",
-          "link": "https://allafrica.com/stories/202612210155.html",
-          "description": "[Nile Post] Agricultural extension officers and district technical personnel in Kayunga have undergone sensitisation and capacity-building training on regenerative agriculture and the productive use of renewable energy, particularly solar power, as part of efforts to improve food production, restore soil fertility and strengthen household incomes.",
-          "pubDate": "Mon, 21 Dec 2026 05:31:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Uganda: Kayunga Farmers to Benefit From Solar-Powered Irrigation, Regenerative Agriculture Programme"
-        },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
