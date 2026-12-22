@@ -1,11 +1,20 @@
 {
-  "generatedAt": "2026-12-21T23:02:00.380Z",
+  "generatedAt": "2026-12-22T06:44:22.736Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Egypt: Mohamed Mounir, Star Egyptian Singer, Dies at 72",
+          "link": "https://allafrica.com/stories/202612220097.html",
+          "description": "[DW] Mohamed Mounir helped bring his native Nubian culture to popular success in Egypt. Though he rarely commented on politics, his songs became anthems for several political and social movements across the decades.",
+          "pubDate": "Tue, 22 Dec 2026 06:06:30 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Egypt: Mohamed Mounir, Star Egyptian Singer, Dies at 72"
+        },
         {
           "title": "Somalia accuses foreign powers of trying to undermine national security",
           "link": "http://www.africanews.com/2026/12/21/somalia-accuses-foreign-powers-of-trying-to-undermine-national-security/",
@@ -23,24 +32,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Egyptian music icon Mohamed Mounir laid to rest as fans pay tribute"
-        },
-        {
-          "title": "Somalia: Somali Parliament Declares Motion to Summon Transport Minister Invalid, Reviews Domestic Production Bill",
-          "link": "https://allafrica.com/stories/202612210667.html",
-          "description": "[Shabelle] Mogadishu -- Somalia's House of the People on Monday held its 34th sitting of the eighth session, chaired by Speaker Abduqadir Mohamed Nur Jama and attended by the deputy speakers.",
-          "pubDate": "Mon, 21 Dec 2026 15:42:35 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali Parliament Declares Motion to Summon Transport Minister Invalid, Reviews Domestic Production Bill"
-        },
-        {
-          "title": "Somalia: Hirshabelle Leader Attends Funeral Prayer for Late General Koronto in Mogadishu",
-          "link": "https://allafrica.com/stories/202612210666.html",
-          "description": "[Shabelle] Mogadishu -- Hirshabelle State President Ali Abdullahi Hussein (Ali Guudlaawe) on Monday attended the funeral prayer for late Brigadier General Mahmoud Mohamed Maalim (Koronto) at Aden Adde International Airport in Mogadishu, following the repatriation of his body to Somalia.",
-          "pubDate": "Mon, 21 Dec 2026 15:42:10 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Hirshabelle Leader Attends Funeral Prayer for Late General Koronto in Mogadishu"
         },
         {
           "title": "Music icon Mohamed Mounir, who revolutionised Egyptian pop, dies at 72",
@@ -185,30 +176,21 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia, Qatar Discuss Infrastructure Cooperation in Doha"
+        },
+        {
+          "title": "Somalia and Qatar Advance Talks on Key Road Projects",
+          "link": "https://hornobserver.com/articles/3822/Somalia-and-Qatar-Advance-Talks-on-Key-Road-Projects",
+          "description": "The discussions focused on Qatar's contribution to Somalia's infrastructure rehabilitation, particularly roads connecting Mogadishu with surrounding towns and agricultural communities. The proposed Mogadishu–Warsheikh coastal road was also highlighted as an important project for future bilateral cooperation. During the meeting, Minister Ayub Ismail Yusuf expressed appreciation for Qatar's development assistance, specifically acknowledging its contribution to rehabilitating strategic transport corridors linking Mogadishu with Afgoye and Bal'ad. The Mogadishu–Afgoye road, approximately 30 kilome",
+          "pubDate": "Sun, 13 Dec 2026 19:41:45 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia and Qatar Advance Talks on Key Road Projects"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
-        {
-          "title": "Somalia: Somali Parliament Declares Motion to Summon Transport Minister Invalid, Reviews Domestic Production Bill",
-          "link": "https://allafrica.com/stories/202612210667.html",
-          "description": "[Shabelle] Mogadishu -- Somalia's House of the People on Monday held its 34th sitting of the eighth session, chaired by Speaker Abduqadir Mohamed Nur Jama and attended by the deputy speakers.",
-          "pubDate": "Mon, 21 Dec 2026 15:42:35 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali Parliament Declares Motion to Summon Transport Minister Invalid, Reviews Domestic Production Bill"
-        },
-        {
-          "title": "Somalia: Hirshabelle Leader Attends Funeral Prayer for Late General Koronto in Mogadishu",
-          "link": "https://allafrica.com/stories/202612210666.html",
-          "description": "[Shabelle] Mogadishu -- Hirshabelle State President Ali Abdullahi Hussein (Ali Guudlaawe) on Monday attended the funeral prayer for late Brigadier General Mahmoud Mohamed Maalim (Koronto) at Aden Adde International Airport in Mogadishu, following the repatriation of his body to Somalia.",
-          "pubDate": "Mon, 21 Dec 2026 15:42:10 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Hirshabelle Leader Attends Funeral Prayer for Late General Koronto in Mogadishu"
-        },
         {
           "title": "Female genital cutting shows signs of resurgence in Kenya",
           "link": "http://www.africanews.com/2026/12/21/female-genital-cutting-shows-signs-of-resurgence-in-kenya/",
@@ -370,30 +352,21 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somali President Taps Ahmed Fiqi as National Security Adviser"
+        },
+        {
+          "title": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia",
+          "link": "https://hornobserver.com/articles/3818/Two-Ugandan-Pilots-Among-13-Killed-in-Military-Helicopter-Crash-in-Somalia",
+          "description": "The helicopter, owned by the Somali Armed Forces, was heading back to Mogadishu after delivering military supplies when it crashed. All 13 people on board died. Somalia's Ministry of Defence confirmed the deaths. However, reports differed over the type of aircraft involved.&nbsp; The two Ugandan pilots belonged to the Uganda People's Defence Forces (UPDF) and were serving with the Somali Air Force under a bilateral military cooperation agreement between the two countries. In a statement released on Saturday, Colonel Chris Magezi, Acting Director of Defence Public Information at Uganda's Minist",
+          "pubDate": "Sun, 13 Dec 2026 10:40:16 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Two Ugandan Pilots Among 13 Killed in Military Helicopter Crash in Somalia"
         }
       ]
     },
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
-        {
-          "title": "Somalia: Somali Parliament Declares Motion to Summon Transport Minister Invalid, Reviews Domestic Production Bill",
-          "link": "https://allafrica.com/stories/202612210667.html",
-          "description": "[Shabelle] Mogadishu -- Somalia's House of the People on Monday held its 34th sitting of the eighth session, chaired by Speaker Abduqadir Mohamed Nur Jama and attended by the deputy speakers.",
-          "pubDate": "Mon, 21 Dec 2026 15:42:35 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali Parliament Declares Motion to Summon Transport Minister Invalid, Reviews Domestic Production Bill"
-        },
-        {
-          "title": "Somalia: Hirshabelle Leader Attends Funeral Prayer for Late General Koronto in Mogadishu",
-          "link": "https://allafrica.com/stories/202612210666.html",
-          "description": "[Shabelle] Mogadishu -- Hirshabelle State President Ali Abdullahi Hussein (Ali Guudlaawe) on Monday attended the funeral prayer for late Brigadier General Mahmoud Mohamed Maalim (Koronto) at Aden Adde International Airport in Mogadishu, following the repatriation of his body to Somalia.",
-          "pubDate": "Mon, 21 Dec 2026 15:42:10 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Hirshabelle Leader Attends Funeral Prayer for Late General Koronto in Mogadishu"
-        },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
           "link": "https://hornobserver.com/articles/3837/Laftagareens-Forces-Take-Over-Wajid-in-Southwest-Somalia",
@@ -556,6 +529,15 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "Sudan: 35 Miners Killed in Kassala Shaft Collapse",
+          "link": "https://allafrica.com/stories/202612220010.html",
+          "description": "[Dabanga] Amsterdam / Kassala -- At least 35 artisanal miners have been killed and nine others injured after a shaft collapsed at the Karkara gold mine in Atbara River locality, Kassala state. The Sudanese Mineral Resources Company says all miners who were trapped underground have been rescued.",
+          "pubDate": "Tue, 22 Dec 2026 04:42:35 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: 35 Miners Killed in Kassala Shaft Collapse"
+        },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
