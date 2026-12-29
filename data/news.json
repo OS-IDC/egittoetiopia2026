@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:01:41.239Z",
+  "generatedAt": "2026-12-29T02:58:50.604Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -7,13 +7,13 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Egitto: Taqa Arabia acquisisce il 10 per cento di Quick Fuel, gestore stazioni militari Wataniya",
-          "link": "https://www.agenzianova.com/a/0/8176546/2026-12-28/egitto-taqa-arabia-acquisisce-il-10-per-cento-di-quick-fuel-gestore-stazioni-militari-wataniya",
-          "description": "28 dic 19:22 - (Agenzia Nova) - Il gruppo energetico egiziano Taqa Arabia ha siglato gli accordi definitivi per acquisire una partecipazione... (Cae)",
-          "pubDate": "2026-12-28T19:22:07+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: Taqa Arabia acquisisce il 10 per cento di Quick Fuel, gestore stazioni militari Wataniya"
+          "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
+          "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
+          "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
+          "pubDate": "Mon, 28 Dec 2026 21:06:06 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
         },
         {
           "title": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met",
@@ -183,6 +183,15 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
+          "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
+          "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
+          "pubDate": "Mon, 28 Dec 2026 21:06:06 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
+        },
+        {
           "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
           "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
           "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
@@ -349,15 +358,6 @@
     "ethiopia-sea-access": {
       "title": "Accesso etiope al mare",
       "items": [
-        {
-          "title": "Arabia Saudita-Siria: intesa su 26 progetti agricoli da 1,07 miliardi di dollari",
-          "link": "https://www.agenzianova.com/a/0/8176529/2026-12-28/arabia-saudita-siria-intesa-su-26-progetti-agricoli-da-1-07-miliardi-di-dollari",
-          "description": "28 dic 18:50 - (Agenzia Nova) - L'Arabia Saudita e la Siria hanno presentato 26 opportunita' di investimento e partenariato commerciale tra... (Res)",
-          "pubDate": "2026-12-28T18:50:18+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Arabia Saudita-Siria: intesa su 26 progetti agricoli da 1,07 miliardi di dollari"
-        },
         {
           "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
           "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
@@ -528,6 +528,15 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
+        },
+        {
+          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
+          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
+          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
+          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
         }
       ]
     },
@@ -539,6 +548,24 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
+          "title": "How Can Africa Design A New Paradigm for Development",
+          "link": "http://www.asiabulletin.com/news/279522363/how-can-africa-design-a-new-paradigm-for-development",
+          "source": "asiabulletin.com",
+          "pubDate": "2026-12-28T16:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "How Can Africa Design A New Paradigm for Development"
+        },
+        {
+          "title": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?",
+          "link": "https://www.middleeasteye.net/opinion/2027-year-sudans-forgotten-war-becomes-everybody-problem",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-12-28T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?"
+        },
+        {
           "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
           "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
           "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
@@ -548,13 +575,31 @@
           "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
-          "title": "Cairo tops global pollution ranking as thick haze blankets capital",
-          "link": "http://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/",
-          "description": "A thick blanket of dust hung over Cairo on Thursday as the Egyptian capital ranked the world's most polluted major city for a second straight day, according to Swiss monitoring company IQAir",
-          "pubDate": "Thu, 24 Dec 2026 17:15:37 +0000",
-          "source": "Africanews",
+          "title": "Sudan and Ethiopia edge towards a war neither can afford",
+          "link": "https://www.garoweonline.com/en/opinions/sudan-and-ethiopia-edge-towards-a-war-neither-can-afford",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-28T11:00:00Z",
           "lang": "en",
-          "titleIt": "Cairo tops global pollution ranking as thick haze blankets capital"
+          "description": "",
+          "titleIt": "Sudan and Ethiopia edge towards a war neither can afford"
+        },
+        {
+          "title": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts",
+          "link": "https://allafrica.com/stories/202612280042.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-28T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts"
+        },
+        {
+          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
+          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
+          "source": "capitalethiopia.com",
+          "pubDate": "2026-12-27T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
         },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
@@ -564,6 +609,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
+        },
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
+        {
+          "title": "Foreign Boats Face Trade Ban in Ethiopia",
+          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
         }
       ]
     }
