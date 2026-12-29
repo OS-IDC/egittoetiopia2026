@@ -1,11 +1,38 @@
 {
-  "generatedAt": "2026-12-29T12:32:26.005Z",
+  "generatedAt": "2026-12-29T21:13:57.361Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "'Shocking': Somalis fear impact of US ban on cash transfers",
+          "link": "http://www.africanews.com/2026/12/29/shocking-somalis-fear-impact-of-us-ban-on-cash-transfers/",
+          "description": "As 2026 draws to a close, Somalia is facing multiple crises. More than 5 million people face extreme hunger, with conflict and drought threatening to make the situation worse. Now a US plan to ban cash transfers from to Somalia could cut off a vital safety net for many.",
+          "pubDate": "Tue, 29 Dec 2026 14:21:51 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "'Shocking': Somalis fear impact of US ban on cash transfers"
+        },
+        {
+          "title": "Somalia Appeals to U.S. to Keep Money Transfers Flowing as IGAD Calls for Talks",
+          "link": "https://hornobserver.com/articles/3845/Somalia-Appeals-to-US-to-Keep-Money-Transfers-Flowing-as-IGAD-Calls-for-Talks",
+          "description": "The appeal was made by Somalia's Ministry of Foreign Affairs and International Cooperation in a statement released Tuesday. The ministry said money sent home by Somalis living abroad, particularly in the United States, helps families pay for food, rent, education and health care. For many households, these transfers are more than extra income. They are often what keeps families going when work is scarce, livestock have died or crops have failed. The government warned that restricting remittances could worsen the situation for already vulnerable communities and place further pressure on the cou",
+          "pubDate": "Tue, 29 Dec 2026 17:07:21 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Appeals to U.S. to Keep Money Transfers Flowing as IGAD Calls for Talks"
+        },
+        {
+          "title": "When the Job Is Posted Online, but Decided Offline",
+          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
+          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
+          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+        },
         {
           "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
           "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
@@ -149,21 +176,30 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
-        },
-        {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "'Shocking': Somalis fear impact of US ban on cash transfers",
+          "link": "http://www.africanews.com/2026/12/29/shocking-somalis-fear-impact-of-us-ban-on-cash-transfers/",
+          "description": "As 2026 draws to a close, Somalia is facing multiple crises. More than 5 million people face extreme hunger, with conflict and drought threatening to make the situation worse. Now a US plan to ban cash transfers from to Somalia could cut off a vital safety net for many.",
+          "pubDate": "Tue, 29 Dec 2026 14:21:51 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "'Shocking': Somalis fear impact of US ban on cash transfers"
+        },
+        {
+          "title": "When the Job Is Posted Online, but Decided Offline",
+          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
+          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
+          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+        },
         {
           "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
           "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
@@ -226,15 +262,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "SJS: Somali Media Urged to Defend Press Freedom and Democratic Values Amid Expanding Chinese Influence"
-        },
-        {
-          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-          "description": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from neighbouring Ethiopia to attack its positions.",
-          "pubDate": "Fri, 25 Dec 2026 20:24:41 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Three dead as Sudan army says RSF attacked from Ethiopia"
         },
         {
           "title": "Two Chinese nationals arrested over alleged Sh91.8 million M-Pesa fraud in Kenya",
@@ -334,15 +361,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
-        },
-        {
-          "title": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say",
-          "link": "https://hornobserver.com/articles/3826/Somalias-Information-Minister-Threatens-Journalists-with-Arrests-and-Media-Closures-Over-Baidoa-Conflict-Reporting-SJS-Say",
-          "description": "On 11 December 2026, during an event held in Mogadishu, Minister of Information, Culture and Tourism, Abdulfatah Kasim Mohamud, delivered a speech in which he adopted a strongly confrontational tone, threatening journalists and media organizations with government action, including closure of media outlets, revocation of licenses and possible arrest. His remarks targeted media outlets that he accused of opposing the Somali Federal Government's actions in Southwest State. He also made unsubstantiated allegations linking independent media coverage of the armed conflict in Southwest State to the U",
-          "pubDate": "Wed, 16 Dec 2026 21:42:53 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         }
       ]
     },
@@ -350,13 +368,22 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Speciale difesa: Turchia, accordo per esportazione di sei elicotteri militari Atak in Bangladesh",
-          "link": "https://www.agenzianova.com/a/0/8178852/2026-12-29/speciale-difesa-turchia-accordo-per-esportazione-di-sei-elicotteri-militari-atak-in-bangladesh",
-          "description": "29 dic 13:30 - (Agenzia Nova) - La Turchia ha siglato un accordo che prevede l'esportazione di sei elicotteri T129 Atak in Bangladesh. Secondo... (Tua)",
-          "pubDate": "2026-12-29T13:30:20+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale difesa: Turchia, accordo per esportazione di sei elicotteri militari Atak in Bangladesh"
+          "title": "When the Job Is Posted Online, but Decided Offline",
+          "link": "https://hornobserver.com/articles/3844/When-the-Job-Is-Posted-Online-but-Decided-Offline",
+          "description": "Weeks pass. Then months. They never get a call for a test or an interview. Later, they find out through a friend who got the job—and almost always, it is someone who had a connection inside the local administration. It is one of the worst-kept secrets in Somalia's job market. The vacancies are advertised in public, on clean websites with big promises about fairness and equal opportunity. Yet everyone knows that for many roles, the real decision is made long before the shortlist is even printed. How It Actually Happens To be fair, most international organizations do not set out to break their o",
+          "pubDate": "Tue, 29 Dec 2026 16:39:30 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "When the Job Is Posted Online, but Decided Offline"
+        },
+        {
+          "title": "Trump warns of further action against Cuba as New Yorkers protest US strikes",
+          "link": "http://www.africanews.com/2026/12/29/trump-warns-of-further-action-against-cuba-as-new-yorkers-protest-us-strikes/",
+          "description": "US President Donald Trump has suggested there is no immediate strategic need to topple Cuba's government, despite escalating pressure on the island. The remarks follow a US strike on a Cuban naval shipyard, marking a further escalation in tensions between the two countries.",
+          "pubDate": "Tue, 29 Dec 2026 13:32:14 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Trump warns of further action against Cuba as New Yorkers protest US strikes"
         },
         {
           "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
@@ -402,15 +429,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?"
-        },
-        {
-          "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-          "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-          "description": "Drone strikes killed three people Friday in Sudan's eastern city of Gedaref, as the army said paramilitary Rapid Support Forces (RSF) fighters had crossed from neighbouring Ethiopia to attack its positions.",
-          "pubDate": "Fri, 25 Dec 2026 20:24:41 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Three dead as Sudan army says RSF attacked from Ethiopia"
         },
         {
           "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
@@ -492,15 +510,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
-        },
-        {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
         }
       ]
     },
