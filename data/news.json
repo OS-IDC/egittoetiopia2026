@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:58:50.604Z",
+  "generatedAt": "2026-12-29T12:32:26.005Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -32,24 +32,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met"
-        },
-        {
-          "title": "Somalia: Galmudug Leader Signs Security Laws and Approves 2027 Budget",
-          "link": "https://allafrica.com/stories/202612280191.html",
-          "description": "[Shabelle] Dhuusamareeb -- Galmudug regional leader Liibaan Ahmed Hassan has signed three laws and approved the regional government's 2027 annual budget following their passage by the Galmudug Parliament.",
-          "pubDate": "Mon, 28 Dec 2026 10:23:20 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Galmudug Leader Signs Security Laws and Approves 2027 Budget"
-        },
-        {
-          "title": "Somalia: Somali President Appoints Mohamed Tahliil Bihi As New Army Ground Forces Commander",
-          "link": "https://allafrica.com/stories/202612280189.html",
-          "description": "[Shabelle] Mogadishu, Somalia -- Somali President Hassan Sheikh Mohamud has appointed Major General Mohamed Tahliil Bihi as the new commander of the Somali National Army's (SNA) Ground Forces.",
-          "pubDate": "Mon, 28 Dec 2026 10:23:19 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somali President Appoints Mohamed Tahliil Bihi As New Army Ground Forces Commander"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -183,6 +165,33 @@
       "title": "Dossier Somaliland",
       "items": [
         {
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+        },
+        {
+          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
+          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
+          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
+        },
+        {
+          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
+          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
+          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
+          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
+        },
+        {
           "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
           "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
           "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
@@ -190,15 +199,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Mon, 28 Dec 2026 16:51:14 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme"
         },
         {
           "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
@@ -343,15 +343,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
-        },
-        {
-          "title": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops",
-          "link": "https://hornobserver.com/articles/3824/Liberty-Establishes-Mogadishu-Presence-as-Somalias-Oil-Sector-Develops",
-          "description": "Federal government officials attended the opening ceremony, marking a new phase in the company's engagement with Somalia's petroleum sector. The Somali Petroleum Authority welcomed the development, saying Liberty's presence in Mogadishu could encourage other international companies to explore investment opportunities in the country. The opening comes as Somalia seeks to attract international energy companies to assess its offshore resources. Eng. Yusuf Abdi Ali Hoshow, a petroleum engineer, said the petroleum agreements reached by Somalia could open a new chapter for the country's oil and gas ",
-          "pubDate": "Mon, 14 Dec 2026 22:13:07 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Liberty Establishes Mogadishu Presence as Somalia's Oil Sector Develops"
         }
       ]
     },
@@ -359,31 +350,40 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-new-employment-opportunities-in-italy-through-legal-migrati/",
+          "title": "Speciale difesa: Turchia, accordo per esportazione di sei elicotteri militari Atak in Bangladesh",
+          "link": "https://www.agenzianova.com/a/0/8178852/2026-12-29/speciale-difesa-turchia-accordo-per-esportazione-di-sei-elicotteri-militari-atak-in-bangladesh",
+          "description": "29 dic 13:30 - (Agenzia Nova) - La Turchia ha siglato un accordo che prevede l'esportazione di sei elicotteri T129 Atak in Bangladesh. Secondo... (Tua)",
+          "pubDate": "2026-12-29T13:30:20+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale difesa: Turchia, accordo per esportazione di sei elicotteri militari Atak in Bangladesh"
+        },
+        {
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT",
+          "source": "BBC Africa",
+          "lang": "en",
+          "titleIt": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
+        },
+        {
+          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
+          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
           "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Mon, 28 Dec 2026 16:51:14 +0000",
+          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
           "source": "Africanews",
           "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for new employment opportunities in Italy through legal migration scheme"
+          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
         },
         {
-          "title": "Sudan: DNHR Calls for Urgent Civilian Protection Amid Reports of Killings and Displacement",
-          "link": "https://allafrica.com/stories/202612280230.html",
-          "description": "[Darfur Network for Human Rights] The Darfur Network for Human Rights (DNHR) is alarmed by renewed reports of civilian deaths, injuries and displacement in West Kordofan, Gedaref, Blue Nile and Central Darfur. We call on all parties to the conflict to protect civilians, allow humanitarian teams to reach affected communities and cooperate with independent investigations into reported violations.",
-          "pubDate": "Mon, 28 Dec 2026 13:03:50 GMT",
-          "source": "AllAfrica",
+          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
+          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
+          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
+          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "titleIt": "Sudan: DNHR Calls for Urgent Civilian Protection Amid Reports of Killings and Displacement"
-        },
-        {
-          "title": "Nigeria: Expired Military Clearance Threatens Humanitarian Cargo Movements in North-East",
-          "link": "https://allafrica.com/stories/202612280225.html",
-          "description": "[This Day] Group wants temporary military authorisationEmmanuel Addeh in AbujaThe movement of humanitarian supplies to conflict-affected communities in Nigeria's North-east could face disruptions following the expiration of military clearance required for the transportation of humanitarian cargo, according to a document detailing a coordination meeting of humanitarian organisations in Maiduguri.",
-          "pubDate": "Mon, 28 Dec 2026 13:01:46 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Nigeria: Expired Military Clearance Threatens Humanitarian Cargo Movements in North-East"
+          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
         },
         {
           "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
@@ -413,15 +413,6 @@
           "titleIt": "Three dead as Sudan army says RSF attacked from Ethiopia"
         },
         {
-          "title": "'Important milestone': Libya's Tripoli airport reopens after 12 years",
-          "link": "http://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
-          "description": "Libya on Thursday reopened Tripoli airport, which had been closed since 2014 after it was destroyed during the armed conflict that followed the fall of Muammar Gaddafi.",
-          "pubDate": "Fri, 25 Dec 2026 13:00:43 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "'Important milestone': Libya's Tripoli airport reopens after 12 years"
-        },
-        {
           "title": "Gunfire Erupts Near Mogadishu Airport Over Demolition of Former Intelligence Chief's Property",
           "link": "https://hornobserver.com/articles/3838/Gunfire-Erupts-Near-Mogadishu-Airport-Over-Demolition-of-Former-Intelligence-Chiefs-Property",
           "description": "The confrontation began when soldiers reportedly linked to Villa Somalia, the presidential palace, arrived in the airport area with bulldozers to demolish buildings owned by Gaafow. His armed security personnel moved to prevent the operation, triggering an exchange of gunfire that continued into the night. Gaafow later accused President Hassan Sheikh Mohamud's family of using government forces to carry out the demolition. In a public statement, he alleged that the operation was intended to benefit neighboring property linked to the president's daughter, Jihan Hassan. The allegations could not ",
@@ -438,33 +429,6 @@
           "source": "BBC Africa",
           "lang": "en",
           "titleIt": "'The Beyoncé of Somalia' - Ali on world titles and being targeted by al-Shabab"
-        },
-        {
-          "title": "Woman stabbed to death on street near Pescara",
-          "link": "https://www.ansa.it/english/news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_5c30b076-526f-40cb-9c98-39558629dd26.html",
-          "description": "(ANSA) - ROME, 23 DIC - - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reporte",
-          "pubDate": "Wed, 23 Dec 2026 12:16:13 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Woman stabbed to death on street near Pescara"
-        },
-        {
-          "title": "Woman stabbed to death on street near Pescara",
-          "link": "https://www.ansa.it/english/news/general_news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_a560235e-c970-4583-9a24-88b2588b9457.html",
-          "description": "(ANSA) - ROME, 23 DIC - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reportedl",
-          "pubDate": "Wed, 23 Dec 2026 12:15:50 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Woman stabbed to death on street near Pescara"
-        },
-        {
-          "title": "Woman stabbed to death on street near Pescara",
-          "link": "https://www.ansa.it/english/news/2026/12/23/woman-stabbed-to-death-on-street-near-pescara_dd622e15-24cc-45f0-93b0-10faf634afe8.html",
-          "description": "(ANSA) - ROME, 23 DIC - A 22-year-old woman of North African is dead after being stabbed in a street in the centre of Città Sant'Angelo, a town near Pescara, sources said on Wednesday. The victim's father is suspected of the homicide and reportedly turned himself in to Carabinieri police after the fatal knife attack. It had initially been reported that the woman's partner was the suspected killer. It is appears that the father was involved in a legal dispute with the victim and he reportedly travelled from outside the Abruzzo region to commit the crime. \"They ruined my life,\" the man reportedl",
-          "pubDate": "Wed, 23 Dec 2026 12:15:50 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "Woman stabbed to death on street near Pescara"
         },
         {
           "title": "Laftagareen's Forces Take Over Wajid in Southwest Somalia",
@@ -548,22 +512,13 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "How Can Africa Design A New Paradigm for Development",
-          "link": "http://www.asiabulletin.com/news/279522363/how-can-africa-design-a-new-paradigm-for-development",
-          "source": "asiabulletin.com",
-          "pubDate": "2026-12-28T16:45:00Z",
+          "title": "Syria and Egypt condemn regional tensions and Israeli violations",
+          "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
+          "description": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
+          "pubDate": "Tue, 29 Dec 2026 11:44:16 +0000",
+          "source": "Africanews",
           "lang": "en",
-          "description": "",
-          "titleIt": "How Can Africa Design A New Paradigm for Development"
-        },
-        {
-          "title": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?",
-          "link": "https://www.middleeasteye.net/opinion/2027-year-sudans-forgotten-war-becomes-everybody-problem",
-          "source": "middleeasteye.net",
-          "pubDate": "2026-12-28T13:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?"
+          "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
         },
         {
           "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
@@ -575,33 +530,6 @@
           "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
-          "title": "Sudan and Ethiopia edge towards a war neither can afford",
-          "link": "https://www.garoweonline.com/en/opinions/sudan-and-ethiopia-edge-towards-a-war-neither-can-afford",
-          "source": "garoweonline.com",
-          "pubDate": "2026-12-28T11:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Sudan and Ethiopia edge towards a war neither can afford"
-        },
-        {
-          "title": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts",
-          "link": "https://allafrica.com/stories/202612280042.html",
-          "source": "allafrica.com",
-          "pubDate": "2026-12-28T06:00:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts"
-        },
-        {
-          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
-          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
-          "source": "capitalethiopia.com",
-          "pubDate": "2026-12-27T03:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
-        },
-        {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
           "description": "The decision, issued in his capacity as chairman of Sudan's Higher Committee for Combating Illegal Migration and Human Trafficking, provides for the formation of subcommittees across the country's states. The committees will be chaired by heads of judicial institutions and include representatives of relevant government agencies. Their responsibilities include developing state-level strategies to address the root causes of human trafficking, reviewing existing legislation related to illegal migration and human trafficking, and submitting proposals and recommendations to strengthen the legal fra",
@@ -609,24 +537,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
-        },
-        {
-          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
-          "link": "https://www.thereporterethiopia.com/54105/",
-          "source": "thereporterethiopia.com",
-          "pubDate": "2026-12-19T08:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
-        },
-        {
-          "title": "Foreign Boats Face Trade Ban in Ethiopia",
-          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
-          "source": "riotimesonline.com",
-          "pubDate": "2026-12-09T06:30:00Z",
-          "lang": "en",
-          "description": "",
-          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
         }
       ]
     }
