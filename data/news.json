@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-30T11:52:55.595Z",
+  "generatedAt": "2026-12-30T23:47:28.275Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
+          "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
+          "pubDate": "Wed, 30 Dec 2026 22:50:44 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
+        },
+        {
+          "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
+          "link": "https://hornobserver.com/articles/3846/Somalia-Puntland-Journalist-Held-After-Police-Raid-Radio-Station-Over-Report-on-Cattle-in-Qardho",
+          "description": "Guled Abdirizaq, also known as Guled Kibonge, is the founder of Radio Anfac, a local FM radio station and online media platform. His arrest followed the publication of a report highlighting concerns about the growing number of cattle in the city, which residents said had created hygiene and safety problems. The report also called on Qardho Mayor Abdi Said Qaal to address the issue. According to the Somali Journalists Syndicate (SJS), armed police officers raided the station and confiscated camera equipment before arresting Abdirizaq. He was later transferred to the main prison, where he remain",
+          "pubDate": "Wed, 30 Dec 2026 16:40:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho"
+        },
         {
           "title": "Somalis fear impact of Trump's plan to ban US money transfers",
           "link": "http://www.africanews.com/2026/12/29/somalis-fear-impact-of-trumps-plan-to-ban-us-money-transfers/",
@@ -167,15 +185,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
-        },
-        {
-          "title": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say",
-          "link": "https://hornobserver.com/articles/3826/Somalias-Information-Minister-Threatens-Journalists-with-Arrests-and-Media-Closures-Over-Baidoa-Conflict-Reporting-SJS-Say",
-          "description": "On 11 December 2026, during an event held in Mogadishu, Minister of Information, Culture and Tourism, Abdulfatah Kasim Mohamud, delivered a speech in which he adopted a strongly confrontational tone, threatening journalists and media organizations with government action, including closure of media outlets, revocation of licenses and possible arrest. His remarks targeted media outlets that he accused of opposing the Somali Federal Government's actions in Southwest State. He also made unsubstantiated allegations linking independent media coverage of the armed conflict in Southwest State to the U",
-          "pubDate": "Wed, 16 Dec 2026 21:42:53 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         }
       ]
     },
@@ -183,13 +192,31 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Pakistan-Arabia Saudita: Sharif ringrazia Mohammed bin Salman per l'ok al libero scambio con il Golfo (2)",
-          "link": "https://www.agenzianova.com/a/0/8182385/2026-12-30/pakistan-arabia-saudita-sharif-ringrazia-mohammed-bin-salman-per-l-ok-al-libero-scambio-con-il-golfo-2",
-          "description": "30 dic 12:36 - (Agenzia Nova) - L'accordo di libero scambio dovrebbe garantire ai prodotti pachistani un accesso preferenziale al mercato,... (Inn)",
-          "pubDate": "2026-12-30T12:36:26+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Pakistan-Arabia Saudita: Sharif ringrazia Mohammed bin Salman per l'ok al libero scambio con il Golfo (2)"
+          "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
+          "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
+          "pubDate": "Wed, 30 Dec 2026 22:50:44 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
+        },
+        {
+          "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
+          "link": "https://hornobserver.com/articles/3846/Somalia-Puntland-Journalist-Held-After-Police-Raid-Radio-Station-Over-Report-on-Cattle-in-Qardho",
+          "description": "Guled Abdirizaq, also known as Guled Kibonge, is the founder of Radio Anfac, a local FM radio station and online media platform. His arrest followed the publication of a report highlighting concerns about the growing number of cattle in the city, which residents said had created hygiene and safety problems. The report also called on Qardho Mayor Abdi Said Qaal to address the issue. According to the Somali Journalists Syndicate (SJS), armed police officers raided the station and confiscated camera equipment before arresting Abdirizaq. He was later transferred to the main prison, where he remain",
+          "pubDate": "Wed, 30 Dec 2026 16:40:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho"
+        },
+        {
+          "title": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
+          "link": "http://www.africanews.com/2026/12/30/arab-league-unanimously-condemns-ethiopian-aggression-in-sudan/",
+          "description": "Khartoum says it has evidence Addis Ababa is allowing the paramilitary RSF to launch attacks in eastern Sudan from its territory.",
+          "pubDate": "Wed, 30 Dec 2026 11:36:34 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan"
         },
         {
           "title": "Somalis fear impact of Trump's plan to ban US money transfers",
@@ -343,24 +370,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
-          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
-          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
-          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa",
-          "link": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa",
-          "description": "In a statement released Thursday, the government said the move violated Somalia's sovereignty and territorial integrity. It insisted that Hargeisa is part of the Federal Republic of Somalia and that decisions involving foreign diplomatic representation must be handled by the federal government. Mogadishu called on the UAE to withdraw the appointment and stop any dealings with Hargeisa that have not been authorized by Somalia's federal authorities. The government also said the decision went against the principles of the United Nations Charter, the African Union's founding act and international ",
-          "pubDate": "Thu, 17 Dec 2026 18:06:12 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
         }
       ]
     },
@@ -368,13 +377,31 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Pakistan-Arabia Saudita: Sharif ringrazia Mohammed bin Salman per l'ok al libero scambio con il Golfo (2)",
-          "link": "https://www.agenzianova.com/a/0/8182385/2026-12-30/pakistan-arabia-saudita-sharif-ringrazia-mohammed-bin-salman-per-l-ok-al-libero-scambio-con-il-golfo-2",
-          "description": "30 dic 12:36 - (Agenzia Nova) - L'accordo di libero scambio dovrebbe garantire ai prodotti pachistani un accesso preferenziale al mercato,... (Inn)",
-          "pubDate": "2026-12-30T12:36:26+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Pakistan-Arabia Saudita: Sharif ringrazia Mohammed bin Salman per l'ok al libero scambio con il Golfo (2)"
+          "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
+          "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
+          "pubDate": "Wed, 30 Dec 2026 22:50:44 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
+        },
+        {
+          "title": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown",
+          "link": "http://www.africanews.com/2026/12/30/hezbollah-supporters-block-beirut-roads-as-protests-erupt-over-lebanese-government-crackdo/",
+          "description": "Tensions are escalating in Lebanon as Hezbollah supporters take to the streets of Beirut, blocking major roads and setting fire to tyres and rubbish containers in protest against the government's latest move to prosecute group members accused of smuggling explosives into the country.",
+          "pubDate": "Wed, 30 Dec 2026 15:57:08 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Hezbollah supporters block Beirut roads as protests erupt over Lebanese government crackdown"
+        },
+        {
+          "title": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho",
+          "link": "https://hornobserver.com/articles/3846/Somalia-Puntland-Journalist-Held-After-Police-Raid-Radio-Station-Over-Report-on-Cattle-in-Qardho",
+          "description": "Guled Abdirizaq, also known as Guled Kibonge, is the founder of Radio Anfac, a local FM radio station and online media platform. His arrest followed the publication of a report highlighting concerns about the growing number of cattle in the city, which residents said had created hygiene and safety problems. The report also called on Qardho Mayor Abdi Said Qaal to address the issue. According to the Somali Journalists Syndicate (SJS), armed police officers raided the station and confiscated camera equipment before arresting Abdirizaq. He was later transferred to the main prison, where he remain",
+          "pubDate": "Wed, 30 Dec 2026 16:40:13 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia: Puntland Journalist Held After Police Raid Radio Station Over Report on Cattle in Qardho"
         },
         {
           "title": "When the Job Is Posted Online, but Decided Offline",
@@ -510,34 +537,35 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
-        },
-        {
-          "title": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say",
-          "link": "https://hornobserver.com/articles/3826/Somalias-Information-Minister-Threatens-Journalists-with-Arrests-and-Media-Closures-Over-Baidoa-Conflict-Reporting-SJS-Say",
-          "description": "On 11 December 2026, during an event held in Mogadishu, Minister of Information, Culture and Tourism, Abdulfatah Kasim Mohamud, delivered a speech in which he adopted a strongly confrontational tone, threatening journalists and media organizations with government action, including closure of media outlets, revocation of licenses and possible arrest. His remarks targeted media outlets that he accused of opposing the Somali Federal Government's actions in Southwest State. He also made unsubstantiated allegations linking independent media coverage of the armed conflict in Southwest State to the U",
-          "pubDate": "Wed, 16 Dec 2026 21:42:53 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia's Information Minister Threatens Journalists with Arrests and Media Closures Over Baidoa Conflict Reporting, SJS Say"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
-      "items": []
+      "items": [
+        {
+          "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
+          "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
+          "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
+          "pubDate": "Wed, 30 Dec 2026 22:50:44 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
+        },
+        {
+          "title": "Egitto: capitali speculativi nel debito pubblico, acquisti netti per 3,2 miliardi di dollari",
+          "link": "https://www.agenzianova.com/a/0/8183608/2026-12-30/egitto-capitali-speculativi-nel-debito-pubblico-acquisti-netti-per-3-2-miliardi-di-dollari",
+          "description": "30 dic 19:14 - (Agenzia Nova) - L'Egitto ha registrato acquisti netti di capitali speculativi per 3,2 miliardi di dollari sul mercato secondario... (Cae)",
+          "pubDate": "2026-12-30T19:14:54+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Egitto: capitali speculativi nel debito pubblico, acquisti netti per 3,2 miliardi di dollari"
+        }
+      ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
-        {
-          "title": "Sudan: Sudan Warns UN Agencies Against Cutting Aid to Refugees in Al-Gaddaref and Kassala",
-          "link": "https://allafrica.com/stories/202612300066.html",
-          "description": "[SNA] Khartoum (SUNA) - The Ministry of Foreign Affairs and International Cooperation has warned relevant United Nations agencies of the humanitarian and security repercussions of reducing assistance to refugees in Al-Gaddaref and Kassala states. It called for the release of outstanding food rations for November and December 2026 and urged the regular continuation of aid.",
-          "pubDate": "Wed, 30 Dec 2026 05:14:34 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: Sudan Warns UN Agencies Against Cutting Aid to Refugees in Al-Gaddaref and Kassala"
-        },
         {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
           "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
