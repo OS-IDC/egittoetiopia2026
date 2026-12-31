@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-31T09:25:57.724Z",
-  "feedsChecked": 10,
+  "generatedAt": "2026-12-31T17:55:16.594Z",
+  "feedsChecked": 9,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Terrorismo: fonti \"Nova\", soddisfazione in Egitto e Golfo per mosse occidentali contro Fratelli musulmani",
-          "link": "https://www.agenzianova.com/a/0/8184498/2026-12-31/terrorismo-fonti-nova-soddisfazione-in-egitto-e-golfo-per-mosse-occidentali-contro-fratelli-musulmani",
-          "description": "31 dic 10:09 - (Agenzia Nova) - Funzionari della sicurezza in Egitto e negli Stati arabi del Golfo hanno espresso \"grande soddisfazione\" per... (Cae)",
-          "pubDate": "2026-12-31T10:09:04+01:00",
+          "title": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa",
+          "link": "https://www.agenzianova.com/a/0/8183640/2026-12-31/speciale-infrastrutture-egitto-russia-protocollo-d-intesa-per-impianto-desalinizzazione-presso-centrale-nucleare-el-dabaa",
+          "description": "31 dic 16:00 - (Agenzia Nova) - L'Egitto e la Russia hanno siglato un protocollo d'intesa per lo sviluppo di un impianto di desalinizzazione... (Cae)",
+          "pubDate": "2026-12-31T16:00:25+01:00",
           "source": "Agenzia Nova",
           "lang": "it",
-          "titleIt": "Terrorismo: fonti \"Nova\", soddisfazione in Egitto e Golfo per mosse occidentali contro Fratelli musulmani"
+          "titleIt": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa"
         },
         {
-          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
-          "link": "https://allafrica.com/stories/202612310150.html",
-          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
-          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+          "title": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan",
+          "link": "https://www.agenzianova.com/a/0/8184960/2026-12-31/speciale-porti-egitto-eritrea-oggi-incontro-tra-ministri-esteri-focus-su-relazioni-bilaterali-e-sudan",
+          "description": "31 dic 15:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano Badr Abdelatty ricevero' oggi l'omologo dell'Eritrea, Osman Saleh, nella... (Cae)",
+          "pubDate": "2026-12-31T15:00:34+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan"
         },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
@@ -77,24 +77,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met",
-          "link": "https://www.ansa.it/english/news/2026/12/28/new-york-prosecutors-office-returns-seven-artifacts-to-italy-five-from_0d7d9cc1-6695-4806-bcda-2deb71c091be.html",
-          "description": "(ANSA) - ROME, 28 DIC - A new collaboration between the Manhattan District Attorney's Office and the Carabinieri's TPC art cops Cultural Heritage Protection Unit has led to the return of seven ancient artifacts to Italy. These include a mosaic from the 4th-3rd century BC depicting a leopard, and a fragment of an Egyptian statue dating back over three thousand years, which had been recovered by tomb raiders in the port of Ostia. Five of the seven items were seized from the Metropolitan Museum of Art in New York. This repatriation—with a total value exceeding $435,000—marks the twentieth such re",
-          "pubDate": "Mon, 28 Dec 2026 16:12:32 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met"
-        },
-        {
-          "title": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met",
-          "link": "https://www.ansa.it/english/news/lifestyle/arts/2026/12/28/new-york-prosecutors-office-returns-seven-artifacts-to-italy-five-from_d5d36386-5682-4f42-9941-00e79c0b4266.html",
-          "description": "(ANSA) - ROME, 28 DIC - A new collaboration between the Manhattan District Attorney's Office and the Carabinieri's TPC art cops Cultural Heritage Protection Unit has led to the return of seven ancient artifacts to Italy. These include a mosaic from the 4th-3rd century BC depicting a leopard, and a fragment of an Egyptian statue dating back over three thousand years, which had been recovered by tomb raiders in the port of Ostia. Five of the seven items were seized from the Metropolitan Museum of Art in New York. This repatriation—with a total value exceeding $435,000—marks the twentieth such re",
-          "pubDate": "Mon, 28 Dec 2026 16:05:13 +0100",
-          "source": "ANSA English",
-          "lang": "en",
-          "titleIt": "New York Prosecutor's Office returns seven artifacts to Italy, five from the Met"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -185,6 +167,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
+        },
+        {
+          "title": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa",
+          "link": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa",
+          "description": "In a statement released Thursday, the government said the move violated Somalia's sovereignty and territorial integrity. It insisted that Hargeisa is part of the Federal Republic of Somalia and that decisions involving foreign diplomatic representation must be handled by the federal government. Mogadishu called on the UAE to withdraw the appointment and stop any dealings with Hargeisa that have not been authorized by Somalia's federal authorities. The government also said the decision went against the principles of the United Nations Charter, the African Union's founding act and international ",
+          "pubDate": "Thu, 17 Dec 2026 18:06:12 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
+        },
+        {
+          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
+          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
+          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
+          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
@@ -192,13 +192,31 @@
       "title": "Dossier Somaliland",
       "items": [
         {
-          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
-          "link": "https://allafrica.com/stories/202612310150.html",
-          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
-          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
-          "source": "AllAfrica",
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_9e6a536a-4092-45d7-bd96-05c863a411c2.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:51:13 +0100",
+          "source": "ANSA English",
           "lang": "en",
-          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/sports/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_777d2ae4-f7d8-4ef2-a046-93d002dedebc.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:44:16 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan",
+          "link": "http://www.africanews.com/2026/12/31/ethiopia-rejects-arab-league-resolution-condemning-aggression-in-sudan/",
+          "description": "Ethiopia on Wednesday rejected an Arab League resolution that unanimously condemned what it described as Ethiopia’s “aggression” in Sudan. The resolution was passed after Khartoum called for an emergency session to discuss recent cross-border attacks in eastern Sudan.",
+          "pubDate": "Thu, 31 Dec 2026 10:55:53 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan"
         },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
@@ -246,15 +264,6 @@
           "titleIt": "When the Job Is Posted Online, but Decided Offline"
         },
         {
-          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
-        },
-        {
           "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
           "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
           "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
@@ -271,15 +280,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
-        },
-        {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -377,13 +377,40 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
-          "link": "https://allafrica.com/stories/202612310150.html",
-          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
-          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
-          "source": "AllAfrica",
+          "title": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione",
+          "link": "https://www.agenzianova.com/a/0/8184955/2026-12-31/speciale-porti-italia-tunisia-nel-2026-rafforzato-partenariato-strategico-focus-su-energia-e-innovazione",
+          "description": "31 dic 15:00 - (Agenzia Nova) - Sul piano economico, l'Italia si conferma uno dei principali partner commerciali della Tunisia, secondo partner... (Tut)",
+          "pubDate": "2026-12-31T15:00:34+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione"
+        },
+        {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_9e6a536a-4092-45d7-bd96-05c863a411c2.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:51:13 +0100",
+          "source": "ANSA English",
           "lang": "en",
-          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
+          "link": "https://www.ansa.it/english/news/sports/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_777d2ae4-f7d8-4ef2-a046-93d002dedebc.html",
+          "description": "(ANSA) - ROME, 31 DIC - True to her word, Paris Olympics 10,000m silver medallist Nadia Battocletti on Thursday won her fourth consecutive BOclassic New Year's Eve race in Bolzano. In a hard-fought 5km contest, the athlete from Trentino claimed the win in 15:39, edging out Ethiopians Adanu Nenko (+0:01) and Dahdi Dube (+0:05) in the final meters. \"I am truly happy to win this wonderful race near my home once again, with such spectacular support from the crowd,\" said Battocletti. \"It was a bit tougher than usual because I'm still in the preparation phase. The wet conditions on the turns meant w",
+          "pubDate": "Thu, 31 Dec 2026 14:44:16 +0100",
+          "source": "ANSA English",
+          "lang": "en",
+          "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "South Africa and Rwanda brace for loss of access to US free-trade deal",
+          "link": "http://www.africanews.com/2026/12/31/south-africa-and-rwanda-brace-for-loss-of-access-to-us-free-trade-deal/",
+          "description": "For more than two decades, the African Growth and Opportunity Act has given eligible sub-Saharan African nations duty-free access to the US market. The act has been a boon for manufacturing, agriculture and the automotive industry. But come January 1, South Africa and Rwanda will be excluded.",
+          "pubDate": "Thu, 31 Dec 2026 09:43:31 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "South Africa and Rwanda brace for loss of access to US free-trade deal"
         },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
@@ -431,15 +458,6 @@
           "titleIt": "Trump warns of further action against Cuba as New Yorkers protest US strikes"
         },
         {
-          "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
-          "link": "http://www.africanews.com/2026/12/28/refugees-in-ethiopia-train-for-jobs-in-italy-under-legal-migration-scheme/",
-          "description": "In Ethiopia's capital, Addis Ababa, refugees from across the region are taking part in a training programme designed to open up new employment opportunities in Italy.",
-          "pubDate": "Tue, 29 Dec 2026 09:31:29 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme"
-        },
-        {
           "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
           "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
           "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
@@ -447,15 +465,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
-        },
-        {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -544,6 +553,15 @@
       "title": "Fragilità economica egiziana",
       "items": [
         {
+          "title": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti",
+          "link": "https://www.agenzianova.com/a/0/8184981/2026-12-31/speciale-infrastrutture-egitto-governo-punta-a-sette-nuove-zone-franche-per-attrarre-investimenti",
+          "description": "31 dic 16:15 - (Agenzia Nova) - Il governo egiziano punta a investimenti per 7,2 miliardi di dollari attraverso la creazione di sette nuove... (Cae)",
+          "pubDate": "2026-12-31T16:15:25+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti"
+        },
+        {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
           "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
@@ -558,24 +576,6 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
-          "title": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni",
-          "link": "https://allafrica.com/stories/202612310247.html",
-          "description": "[Nile Post] President Museveni has said Uganda's first oil will start flowing in January, 2027.",
-          "pubDate": "Thu, 31 Dec 2026 09:18:50 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni"
-        },
-        {
-          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
-          "link": "https://allafrica.com/stories/202612310150.html",
-          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
-          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
-        },
-        {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
           "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
           "description": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
@@ -583,15 +583,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
-        },
-        {
-          "title": "African Union calls for end to hostilities between Sudan and Ethiopia",
-          "link": "http://www.africanews.com/2026/12/28/african-union-calls-for-end-to-hostilities-between-sudan-and-ethiopia/",
-          "description": "The head of the African Union is calling for an immediate end to hostilities along the Ethiopia-Sudan border. Mahmoud Ali Youssouf expressed grave concern about escalating military and diplomatic tensions between the two neighbors.",
-          "pubDate": "Mon, 28 Dec 2026 11:35:38 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "African Union calls for end to hostilities between Sudan and Ethiopia"
         },
         {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
