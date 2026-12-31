@@ -1,11 +1,29 @@
 {
-  "generatedAt": "2026-12-31T01:03:20.869Z",
+  "generatedAt": "2026-12-31T09:25:57.724Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
+        {
+          "title": "Terrorismo: fonti \"Nova\", soddisfazione in Egitto e Golfo per mosse occidentali contro Fratelli musulmani",
+          "link": "https://www.agenzianova.com/a/0/8184498/2026-12-31/terrorismo-fonti-nova-soddisfazione-in-egitto-e-golfo-per-mosse-occidentali-contro-fratelli-musulmani",
+          "description": "31 dic 10:09 - (Agenzia Nova) - Funzionari della sicurezza in Egitto e negli Stati arabi del Golfo hanno espresso \"grande soddisfazione\" per... (Cae)",
+          "pubDate": "2026-12-31T10:09:04+01:00",
+          "source": "Agenzia Nova",
+          "lang": "it",
+          "titleIt": "Terrorismo: fonti \"Nova\", soddisfazione in Egitto e Golfo per mosse occidentali contro Fratelli musulmani"
+        },
+        {
+          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
+          "link": "https://allafrica.com/stories/202612310150.html",
+          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
+          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+        },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
@@ -167,30 +185,21 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa",
-          "link": "https://hornobserver.com/articles/3828/Somalia-Condemns-UAE-Move-to-Appoint-Representative-in-Hargeisa",
-          "description": "In a statement released Thursday, the government said the move violated Somalia's sovereignty and territorial integrity. It insisted that Hargeisa is part of the Federal Republic of Somalia and that decisions involving foreign diplomatic representation must be handled by the federal government. Mogadishu called on the UAE to withdraw the appointment and stop any dealings with Hargeisa that have not been authorized by Somalia's federal authorities. The government also said the decision went against the principles of the United Nations Charter, the African Union's founding act and international ",
-          "pubDate": "Thu, 17 Dec 2026 18:06:12 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
-        },
-        {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
+          "link": "https://allafrica.com/stories/202612310150.html",
+          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
+          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+        },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
@@ -235,15 +244,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "When the Job Is Posted Online, but Decided Offline"
-        },
-        {
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-          "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
         },
         {
           "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
@@ -377,6 +377,15 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
+          "link": "https://allafrica.com/stories/202612310150.html",
+          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
+          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+        },
+        {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
           "description": "(ANSA) - IL CAIRO, 30 DIC - The third phase of “Italy for Sudan” has begun—the humanitarian initiative promoted by Deputy Prime Minister and Minister of Foreign Affairs Antonio Tajani to support the population affected by the crisis in Sudan, with a particular focus on internally displaced persons and the communities hosting them. The visit to launch this phase, scheduled for December 29–31 in Port Sudan, is part of a broader humanitarian mission this year—which also included a stop in Ethiopia—and is aimed at accompanying and supporting humanitarian aid distribution operations in three states",
@@ -420,15 +429,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Trump warns of further action against Cuba as New Yorkers protest US strikes"
-        },
-        {
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "description": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-          "pubDate": "Tue, 29 Dec 2026 11:22:35 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
         },
         {
           "title": "Refugees in Ethiopia train for jobs in Italy under legal migration scheme",
@@ -551,21 +551,30 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins"
-        },
-        {
-          "title": "Egitto: capitali speculativi nel debito pubblico, acquisti netti per 3,2 miliardi di dollari",
-          "link": "https://www.agenzianova.com/a/0/8183608/2026-12-30/egitto-capitali-speculativi-nel-debito-pubblico-acquisti-netti-per-3-2-miliardi-di-dollari",
-          "description": "30 dic 19:14 - (Agenzia Nova) - L'Egitto ha registrato acquisti netti di capitali speculativi per 3,2 miliardi di dollari sul mercato secondario... (Cae)",
-          "pubDate": "2026-12-30T19:14:54+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Egitto: capitali speculativi nel debito pubblico, acquisti netti per 3,2 miliardi di dollari"
         }
       ]
     },
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
+        {
+          "title": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni",
+          "link": "https://allafrica.com/stories/202612310247.html",
+          "description": "[Nile Post] President Museveni has said Uganda's first oil will start flowing in January, 2027.",
+          "pubDate": "Thu, 31 Dec 2026 09:18:50 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni"
+        },
+        {
+          "title": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy",
+          "link": "https://allafrica.com/stories/202612310150.html",
+          "description": "[Reporter] The Nile Basin: Beyond the Ethiopia-Egypt Water Dispute",
+          "pubDate": "Thu, 31 Dec 2026 05:29:59 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Sudan: Why Does Egypt Want Sudan to Remain in Conflict? the Geopolitical and Hydropolitical Calculations Behind Cairo's Sudan Policy"
+        },
         {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
           "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
