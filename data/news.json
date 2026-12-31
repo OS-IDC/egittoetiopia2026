@@ -1,28 +1,19 @@
 {
-  "generatedAt": "2026-12-31T17:55:16.594Z",
-  "feedsChecked": 9,
+  "generatedAt": "2026-12-31T23:36:02.484Z",
+  "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
     "egypt-somalia": {
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa",
-          "link": "https://www.agenzianova.com/a/0/8183640/2026-12-31/speciale-infrastrutture-egitto-russia-protocollo-d-intesa-per-impianto-desalinizzazione-presso-centrale-nucleare-el-dabaa",
-          "description": "31 dic 16:00 - (Agenzia Nova) - L'Egitto e la Russia hanno siglato un protocollo d'intesa per lo sviluppo di un impianto di desalinizzazione... (Cae)",
-          "pubDate": "2026-12-31T16:00:25+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale infrastrutture: Egitto-Russia, protocollo d'intesa per impianto desalinizzazione presso centrale nucleare El Dabaa"
-        },
-        {
-          "title": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan",
-          "link": "https://www.agenzianova.com/a/0/8184960/2026-12-31/speciale-porti-egitto-eritrea-oggi-incontro-tra-ministri-esteri-focus-su-relazioni-bilaterali-e-sudan",
-          "description": "31 dic 15:00 - (Agenzia Nova) - Il ministro degli Esteri egiziano Badr Abdelatty ricevero' oggi l'omologo dell'Eritrea, Osman Saleh, nella... (Cae)",
-          "pubDate": "2026-12-31T15:00:34+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale porti: Egitto-Eritrea, oggi incontro tra ministri Esteri, focus su relazioni bilaterali e Sudan"
+          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
+          "link": "https://allafrica.com/stories/202612310395.html",
+          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
+          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
         },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
@@ -210,6 +201,33 @@
           "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
         },
         {
+          "title": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid",
+          "link": "https://allafrica.com/stories/202612310437.html",
+          "description": "[Horn Diplomat] Hargeisa, Somaliland -- Somaliland's ruling Waddani Party on Thursday re-elected Hersi Ali Haji Hassan as its chairman, while President Abdirahman Mohamed Abdullahi (Irro) announced his intention to seek a second term in the 2029 presidential election.",
+          "pubDate": "Thu, 31 Dec 2026 12:39:37 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid"
+        },
+        {
+          "title": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees",
+          "link": "https://allafrica.com/stories/202612310403.html",
+          "description": "[ENA] Addis Ababa -- Ethiopia is currently hosting more than 111,800 Sudanese refugees in various parts of the country, underscoring its longstanding commitment to humanitarian solidarity and support for people affected by crises in neighboring countries.",
+          "pubDate": "Thu, 31 Dec 2026 12:23:38 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees"
+        },
+        {
+          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
+          "link": "https://allafrica.com/stories/202612310395.html",
+          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
+          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
+        },
+        {
           "title": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan",
           "link": "http://www.africanews.com/2026/12/31/ethiopia-rejects-arab-league-resolution-condemning-aggression-in-sudan/",
           "description": "Ethiopia on Wednesday rejected an Arab League resolution that unanimously condemned what it described as Ethiopia’s “aggression” in Sudan. The resolution was passed after Khartoum called for an emergency session to discuss recent cross-border attacks in eastern Sudan.",
@@ -343,33 +361,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Warns of Foreign Interference in National Army"
-        },
-        {
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-          "description": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-          "pubDate": "Sun, 20 Dec 2026 01:15:27 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "Hiking boom draws more Kenyans to the mountains despite safety concerns"
-        },
-        {
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-          "description": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-          "pubDate": "Sat, 19 Dec 2026 00:28:59 GMT",
-          "source": "BBC Africa",
-          "lang": "en",
-          "titleIt": "'I feel like a beggar' - the financial burden cancer patients face in Kenya"
-        },
-        {
-          "title": "UAE Facilitates Potential Meeting Between Lapid and Irro",
-          "link": "https://hornobserver.com/articles/3830/UAE-Facilitates-Potential-Meeting-Between-Lapid-and-Irro",
-          "description": "The reported efforts come amid heightened tensions between Somalia and Israel following Israel's illegal recognition of the Somaliland Administration as an independent state on December 26, 2025. The Federal Government of Somalia strongly rejects the decision, maintaining that the territory remains an integral part of the Federal Republic of Somalia. According to security sources, the UAE is working to bring Israel closer to the Somaliland Administration, allegedly using its influence with the Israeli government to strengthen the administration's position and undermine the authority of the Fed",
-          "pubDate": "Thu, 17 Dec 2026 23:01:39 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
         }
       ]
     },
@@ -377,13 +368,13 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
-          "title": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione",
-          "link": "https://www.agenzianova.com/a/0/8184955/2026-12-31/speciale-porti-italia-tunisia-nel-2026-rafforzato-partenariato-strategico-focus-su-energia-e-innovazione",
-          "description": "31 dic 15:00 - (Agenzia Nova) - Sul piano economico, l'Italia si conferma uno dei principali partner commerciali della Tunisia, secondo partner... (Tut)",
-          "pubDate": "2026-12-31T15:00:34+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale porti: Italia-Tunisia, nel 2026 rafforzato partenariato strategico, focus su energia e innovazione"
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+          "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+          "pubDate": "Thu, 31 Dec 2026 21:09:02 GMT",
+          "source": "BBC World",
+          "lang": "en",
+          "titleIt": "'The toughest year for Cubans' - BBC reports from Havana"
         },
         {
           "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
@@ -402,6 +393,33 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
+        },
+        {
+          "title": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal",
+          "link": "https://allafrica.com/stories/202612310433.html",
+          "description": "[Nile Post] US President Donald Trump has signed a proclamation removing Rwanda and South Africa from the African Growth and Opportunity Act (AGOA), ending the two countries' eligibility for preferential access to the US market effective January 1, 2027.",
+          "pubDate": "Thu, 31 Dec 2026 12:35:14 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal"
+        },
+        {
+          "title": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees",
+          "link": "https://allafrica.com/stories/202612310403.html",
+          "description": "[ENA] Addis Ababa -- Ethiopia is currently hosting more than 111,800 Sudanese refugees in various parts of the country, underscoring its longstanding commitment to humanitarian solidarity and support for people affected by crises in neighboring countries.",
+          "pubDate": "Thu, 31 Dec 2026 12:23:38 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees"
+        },
+        {
+          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
+          "link": "https://allafrica.com/stories/202612310395.html",
+          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
+          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
         },
         {
           "title": "South Africa and Rwanda brace for loss of access to US free-trade deal",
@@ -528,24 +546,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
-        },
-        {
-          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
-          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
-          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
-          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
-        },
-        {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
@@ -576,6 +576,69 @@
       "title": "Opacità sui rilasci GERD",
       "items": [
         {
+          "title": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'",
+          "link": "https://allafrica.com/stories/202612310406.html",
+          "description": "[Nile Post] Singer-turned-politician Robert Kyagulanyi, alias Bobi Wine, is set to make a return to music with a new song titled Foot Soldier, scheduled for release in early January 2027.",
+          "pubDate": "Thu, 31 Dec 2026 12:23:41 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'"
+        },
+        {
+          "title": "Eastern Sudan … A Conflict Beyond Borders",
+          "link": "https://english.aawsat.com/opinion/5358790-eastern-sudan%E2%80%A6-conflict-beyond-borders",
+          "source": "english.aawsat.com",
+          "pubDate": "2026-12-31T11:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Eastern Sudan … A Conflict Beyond Borders"
+        },
+        {
+          "title": "Sudanese Analyst Warns Against External Agendas Behind Ethiopia Allegations",
+          "link": "https://allafrica.com/stories/202612310076.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-31T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudanese Analyst Warns Against External Agendas Behind Ethiopia Allegations"
+        },
+        {
+          "title": "Egypt : Will Egypt Allow Sudan to Get Peace ?",
+          "link": "https://allafrica.com/stories/202612310077.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-31T05:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Egypt : Will Egypt Allow Sudan to Get Peace ?"
+        },
+        {
+          "title": "Why Does Egypt Want Sudan To Remain In Conflict ? The Geopolitical And Hydropolitical Calculations Behind Cairo Sudan Policy",
+          "link": "https://www.thereporterethiopia.com/54351/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-31T00:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Why Does Egypt Want Sudan To Remain In Conflict ? The Geopolitical And Hydropolitical Calculations Behind Cairo Sudan Policy"
+        },
+        {
+          "title": "POWER 2026 Year in Review : Defining Stories",
+          "link": "https://www.powermag.com/extraordinary-year-in-power-2026/",
+          "source": "powermag.com",
+          "pubDate": "2026-12-30T21:15:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "POWER 2026 Year in Review : Defining Stories"
+        },
+        {
+          "title": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise",
+          "link": "https://sana.sy/en/international/2372383/",
+          "source": "sana.sy",
+          "pubDate": "2026-12-29T14:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise"
+        },
+        {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
           "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
           "description": "The meeting comes amid heightened tensions following an Israeli strike on a UN peacekeeping position in southern Syria, which killed four Nepalese peacekeepers and wounded eleven others.",
@@ -585,6 +648,78 @@
           "titleIt": "Syria and Egypt condemn regional tensions and Israeli violations"
         },
         {
+          "title": "Ethiopia Global Influence Grows Through Strong Diplomacy , Regional Contributions",
+          "link": "https://allafrica.com/stories/202612290065.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-29T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia Global Influence Grows Through Strong Diplomacy , Regional Contributions"
+        },
+        {
+          "title": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa",
+          "link": "https://allafrica.com/stories/202612290070.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-29T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "East Africa : Egypt Spoiler Regional Policies and Belligerent Role in East Africa"
+        },
+        {
+          "title": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?",
+          "link": "https://news.az/news/could-escalating-tensions-between-sudan-and-ethiopia-trigger-a-wider-regional-war",
+          "source": "news.az",
+          "pubDate": "2026-12-29T04:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Could escalating tensions between Sudan and Ethiopia trigger a wider regional war ?"
+        },
+        {
+          "title": "How Can Africa Design A New Paradigm for Development",
+          "link": "http://www.asiabulletin.com/news/279522363/how-can-africa-design-a-new-paradigm-for-development",
+          "source": "asiabulletin.com",
+          "pubDate": "2026-12-28T16:45:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "How Can Africa Design A New Paradigm for Development"
+        },
+        {
+          "title": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?",
+          "link": "https://www.middleeasteye.net/opinion/2027-year-sudans-forgotten-war-becomes-everybody-problem",
+          "source": "middleeasteye.net",
+          "pubDate": "2026-12-28T13:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Is 2027 the year Sudan  forgotten war  becomes everybody problem ?"
+        },
+        {
+          "title": "Sudan and Ethiopia edge towards a war neither can afford",
+          "link": "https://www.garoweonline.com/en/opinions/sudan-and-ethiopia-edge-towards-a-war-neither-can-afford",
+          "source": "garoweonline.com",
+          "pubDate": "2026-12-28T11:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Sudan and Ethiopia edge towards a war neither can afford"
+        },
+        {
+          "title": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts",
+          "link": "https://allafrica.com/stories/202612280042.html",
+          "source": "allafrica.com",
+          "pubDate": "2026-12-28T06:00:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia : Discussions About Nile River Should Extend Beyond Water Flow - Experts"
+        },
+        {
+          "title": "Ethiopia in the Next World Order : Player or Pawn ?",
+          "link": "https://capitalethiopia.com/2026/12/27/ethiopia-in-the-next-world-order-player-or-pawn/",
+          "source": "capitalethiopia.com",
+          "pubDate": "2026-12-27T03:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Ethiopia in the Next World Order : Player or Pawn ?"
+        },
+        {
           "title": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse",
           "link": "https://hornobserver.com/articles/3836/Sudan-Launches-Anti-Trafficking-Drive-Amid-Somali-Migrant-Abuse",
           "description": "The decision, issued in his capacity as chairman of Sudan's Higher Committee for Combating Illegal Migration and Human Trafficking, provides for the formation of subcommittees across the country's states. The committees will be chaired by heads of judicial institutions and include representatives of relevant government agencies. Their responsibilities include developing state-level strategies to address the root causes of human trafficking, reviewing existing legislation related to illegal migration and human trafficking, and submitting proposals and recommendations to strengthen the legal fra",
@@ -592,6 +727,24 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Sudan Launches Anti-Trafficking Drive Amid Somali Migrant Abuse"
+        },
+        {
+          "title": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability",
+          "link": "https://www.thereporterethiopia.com/54105/",
+          "source": "thereporterethiopia.com",
+          "pubDate": "2026-12-19T08:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "The Horn Of Africa At A Strategic Crossroads : Ethiopia Security Concerns , Geopolitical Rivalries , And The Quest For Regional Stability"
+        },
+        {
+          "title": "Foreign Boats Face Trade Ban in Ethiopia",
+          "link": "https://www.riotimesonline.com/ethiopia-foreign-boats-inland-water-trade/",
+          "source": "riotimesonline.com",
+          "pubDate": "2026-12-09T06:30:00Z",
+          "lang": "en",
+          "description": "",
+          "titleIt": "Foreign Boats Face Trade Ban in Ethiopia"
         }
       ]
     }
