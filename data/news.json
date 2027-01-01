@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:52:44.093Z",
+  "generatedAt": "2027-01-01T16:42:32.929Z",
   "feedsChecked": 10,
   "feedsAttempted": 10,
   "topics": {
@@ -7,13 +7,22 @@
       "title": "Accordi Egitto-Somalia",
       "items": [
         {
-          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
-          "link": "https://allafrica.com/stories/202612310395.html",
-          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
-          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
+          "title": "Somalia holds football final under tight security after death of player",
+          "link": "http://www.africanews.com/2027/01/01/somalia-holds-football-final-under-tight-security-after-death-of-player/",
+          "description": "Football fans returned to Somalia’s national stadium under tight security on Thursday for the final of a tournament marred by the death of a player. Zakariya Ahmed died during Sunday’s semi-final when violence broke out during stoppage time. Police fired tear gas to disperse the crowd.",
+          "pubDate": "Fri, 01 Jan 2027 10:42:49 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Somalia holds football final under tight security after death of player"
+        },
+        {
+          "title": "Somalia: Trump Signs Executive Order Banning U.S. Money Transfers to Somalia",
+          "link": "https://allafrica.com/stories/202701010019.html",
+          "description": "[Horn Diplomat] Washington, Dec. 31 -- U.S. President Donald Trump has signed an executive order prohibiting money transfers to Somalia from or through the United States, citing national security concerns and the risk of terrorist financing.",
+          "pubDate": "Fri, 01 Jan 2027 07:19:30 GMT",
           "source": "AllAfrica",
           "lang": "en",
-          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
+          "titleIt": "Somalia: Trump Signs Executive Order Banning U.S. Money Transfers to Somalia"
         },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
@@ -59,15 +68,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "When the Job Is Posted Online, but Decided Offline"
-        },
-        {
-          "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
-          "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
-          "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
-          "pubDate": "Mon, 28 Dec 2026 21:06:06 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -167,21 +167,57 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "Somalia Condemns UAE Move to Appoint Representative in Hargeisa"
-        },
-        {
-          "title": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes",
-          "link": "https://hornobserver.com/articles/3827/Somalia-Condemns-Looting-of-Humanitarian-Facilities-in-Baidoa-Amid-Deadly-Clashes",
-          "description": "In a statement issued Wednesday, the Southwest State Ministry of Humanitarian Affairs and Disaster Management said al-Shabab militants had looted a health facility operated by international humanitarian organization World Vision International. The ministry also reported widespread looting of health facilities, educational institutions and properties belonging to organizations providing essential public services. It warned that the incidents were depriving vulnerable communities, particularly women and children, of access to lifesaving assistance. In a separate statement, the Somali Disaster Ma",
-          "pubDate": "Wed, 16 Dec 2026 21:56:26 +0300",
-          "source": "Horn Observer",
-          "lang": "en",
-          "titleIt": "Somalia Condemns Looting of Humanitarian Facilities in Baidoa Amid Deadly Clashes"
         }
       ]
     },
     "somaliland": {
       "title": "Dossier Somaliland",
       "items": [
+        {
+          "title": "Congo-Brazzaville: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo",
+          "link": "https://allafrica.com/stories/202701010197.html",
+          "description": "[African Union] Addis Ababa -- The Chairperson of the African Union Commission, H.E. Mahmoud Ali Youssouf, welcomes the joint announcement by the Government of the Democratic Republic of the Congo (DRC) and the Front for the Refoundation of the Nation (FRN) of a one-month humanitarian pause, from 31 December 2026 to 31 January 2027.",
+          "pubDate": "Fri, 01 Jan 2027 15:28:04 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Congo-Brazzaville: AU Chairman Welcomes Humanitarian Pause in the Democratic Republic of the Congo"
+        },
+        {
+          "title": "Somaliland police briefly detain 114 journalists after raiding journalists' union leadership election conference",
+          "link": "https://hornobserver.com/articles/3847/Somaliland-police-briefly-detain-114-journalists-after-raiding-journalists-union-leadership-election-conference",
+          "description": "On Thursday morning, Somaliland police in Hargeisa raided a private house where SOLJA members had gathered for the association's ninth annual conference and leadership elections after the government blocked local hotels to host the union conference and its leadership election. The police suspended the conference and subsequently arrested 114 journalists, including 21 women journalists. In a Facebook post, SOLJA said those arrested included members of the union's leadership. Representatives of SOLJA told SJS that all 114 journalists were taken to a police station, where they were briefly detain",
+          "pubDate": "Fri, 01 Jan 2027 12:41:06 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somaliland police briefly detain 114 journalists after raiding journalists' union leadership election conference"
+        },
+        {
+          "title": "Kenyans welcome 2027 with fireworks, hopes for better year",
+          "link": "http://www.africanews.com/2027/01/01/kenyans-welcome-2027-with-fireworks-hopes-for-better-year/",
+          "description": "As celebrations unfolded across Nairobi, the new year offered Kenyans an opportunity to put the difficulties of the past behind them and embrace fresh possibilities, with hopes for personal fulfilment, economic recovery and a more prosperous future.",
+          "pubDate": "Fri, 01 Jan 2027 09:35:13 +0000",
+          "source": "Africanews",
+          "lang": "en",
+          "titleIt": "Kenyans welcome 2027 with fireworks, hopes for better year"
+        },
+        {
+          "title": "Ethiopia: PM Abiy's Peace Initiative Critical to End Crisis in Sudan, Says Sudanese Novelist, Political Analyst",
+          "link": "https://allafrica.com/stories/202701010018.html",
+          "description": "[ENA] Addis Ababa -- Ethiopia's peace initiative for Sudan comes at a critical time when the country faces a worsening humanitarian crisis and mounting civilian casualties, the Sudanese political analyst and novelist Osama Ahmed noted.",
+          "pubDate": "Fri, 01 Jan 2027 07:19:29 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: PM Abiy's Peace Initiative Critical to End Crisis in Sudan, Says Sudanese Novelist, Political Analyst"
+        },
+        {
+          "title": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa",
+          "link": "https://allafrica.com/stories/202701010010.html",
+          "description": "[ENA] Addis Ababa -- Prime Minister Abiy Ahmed called for renewed global commitment to climate action, urging the international community to reflect on lessons from the past and seize the opportunity to build a more sustainable future.",
+          "pubDate": "Fri, 01 Jan 2027 07:10:52 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa"
+        },
         {
           "title": "Athletics: Battocletti wins her fourth straight BOclassic NYE race",
           "link": "https://www.ansa.it/english/news/2026/12/31/athletics-battocletti-wins-her-fourth-straight-boclassic-nye-race_9e6a536a-4092-45d7-bd96-05c863a411c2.html",
@@ -199,33 +235,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
-        },
-        {
-          "title": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid",
-          "link": "https://allafrica.com/stories/202612310437.html",
-          "description": "[Horn Diplomat] Hargeisa, Somaliland -- Somaliland's ruling Waddani Party on Thursday re-elected Hersi Ali Haji Hassan as its chairman, while President Abdirahman Mohamed Abdullahi (Irro) announced his intention to seek a second term in the 2029 presidential election.",
-          "pubDate": "Thu, 31 Dec 2026 12:39:37 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Somaliland's Ruling Waddani Party Re-Elects Chairman As President Irro Announces 2029 Bid"
-        },
-        {
-          "title": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees",
-          "link": "https://allafrica.com/stories/202612310403.html",
-          "description": "[ENA] Addis Ababa -- Ethiopia is currently hosting more than 111,800 Sudanese refugees in various parts of the country, underscoring its longstanding commitment to humanitarian solidarity and support for people affected by crises in neighboring countries.",
-          "pubDate": "Thu, 31 Dec 2026 12:23:38 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees"
-        },
-        {
-          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
-          "link": "https://allafrica.com/stories/202612310395.html",
-          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
-          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
         },
         {
           "title": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan",
@@ -280,24 +289,6 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "When the Job Is Posted Online, but Decided Offline"
-        },
-        {
-          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
-          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
-          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
-          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
-        },
-        {
-          "title": "Somalis fear impact of Trump's threat to block US money transfers to Somalia",
-          "link": "http://www.africanews.com/2026/12/28/somalis-fear-impact-of-trumps-threat-to-block-us-money-transfers-to-somalia/",
-          "description": "Concern is growing in Somalia following US President Donald Trump's threat to block money transfers from the United States to the country. Trump claims billions of dollars in welfare funds have been misused, alleging some money ends up with criminals and extremist groups.",
-          "pubDate": "Mon, 28 Dec 2026 21:06:06 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Somalis fear impact of Trump's threat to block US money transfers to Somalia"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -368,6 +359,24 @@
       "title": "Accesso etiope al mare",
       "items": [
         {
+          "title": "Nigeria: 'Kano Won't Be a Theatre for Violence', New CP Warns Politicians, Thugs",
+          "link": "https://allafrica.com/stories/202701010016.html",
+          "description": "[Daily Trust] The new Commissioner of Police in Kano State, CP Umar Ahmad Chuso, has warned politicians and their supporters against sponsoring violence ahead of the 2027 general elections, declaring that the police will deal decisively with anyone threatening the peace of the state.",
+          "pubDate": "Fri, 01 Jan 2027 07:19:28 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Nigeria: 'Kano Won't Be a Theatre for Violence', New CP Warns Politicians, Thugs"
+        },
+        {
+          "title": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa",
+          "link": "https://allafrica.com/stories/202701010010.html",
+          "description": "[ENA] Addis Ababa -- Prime Minister Abiy Ahmed called for renewed global commitment to climate action, urging the international community to reflect on lessons from the past and seize the opportunity to build a more sustainable future.",
+          "pubDate": "Fri, 01 Jan 2027 07:10:52 GMT",
+          "source": "AllAfrica",
+          "lang": "en",
+          "titleIt": "Ethiopia: PM Abiy Calls for Renewed Global Climate Action in New Year Message Ahead of COP32 in Addis Ababa"
+        },
+        {
           "title": "'The toughest year for Cubans' - BBC reports from Havana",
           "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
           "description": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
@@ -393,33 +402,6 @@
           "source": "ANSA English",
           "lang": "en",
           "titleIt": "Athletics: Battocletti wins her fourth straight BOclassic NYE race"
-        },
-        {
-          "title": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal",
-          "link": "https://allafrica.com/stories/202612310433.html",
-          "description": "[Nile Post] US President Donald Trump has signed a proclamation removing Rwanda and South Africa from the African Growth and Opportunity Act (AGOA), ending the two countries' eligibility for preferential access to the US market effective January 1, 2027.",
-          "pubDate": "Thu, 31 Dec 2026 12:35:14 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal"
-        },
-        {
-          "title": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees",
-          "link": "https://allafrica.com/stories/202612310403.html",
-          "description": "[ENA] Addis Ababa -- Ethiopia is currently hosting more than 111,800 Sudanese refugees in various parts of the country, underscoring its longstanding commitment to humanitarian solidarity and support for people affected by crises in neighboring countries.",
-          "pubDate": "Thu, 31 Dec 2026 12:23:38 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Ethiopia: Ethiopia Hosts More Than 111,800 Sudanese Refugees"
-        },
-        {
-          "title": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia",
-          "link": "https://allafrica.com/stories/202612310395.html",
-          "description": "[Shabelle] Istanbul -- Türkiye on Wednesday dismissed as \"completely unfounded\" reports that it had withdrawn its F-16 fighter jets from Somalia.",
-          "pubDate": "Thu, 31 Dec 2026 12:12:47 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Somalia: Türkiye Denies Reports of F-16 Withdrawal From Somalia"
         },
         {
           "title": "South Africa and Rwanda brace for loss of access to US free-trade deal",
@@ -474,15 +456,6 @@
           "source": "Africanews",
           "lang": "en",
           "titleIt": "Trump warns of further action against Cuba as New Yorkers protest US strikes"
-        },
-        {
-          "title": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope",
-          "link": "http://www.africanews.com/2026/12/29/ethiopia-sudan-and-dr-congo-a-year-of-war-resilience-and-hope/",
-          "description": "Through reports, personal accounts and insights from its correspondents on the ground, Africanews looks back at a year of conflict and humanitarian challenges. Watch the second part of our special year-end edition.",
-          "pubDate": "Tue, 29 Dec 2026 07:03:34 +0000",
-          "source": "Africanews",
-          "lang": "en",
-          "titleIt": "Ethiopia, Sudan and DR Congo: A year of war, resilience and hope"
         },
         {
           "title": "Trump's Fixation on Somalis: Why Target Less Than 0.1% of America?",
@@ -546,21 +519,21 @@
           "source": "Horn Observer",
           "lang": "en",
           "titleIt": "UAE Facilitates Potential Meeting Between Lapid and Irro"
+        },
+        {
+          "title": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund",
+          "link": "https://hornobserver.com/articles/3829/Somalia-Among-Five-Countries-to-Receive-Funding-from-836-Million-Climate-Fund",
+          "description": "The decision was announced following the Fund's 10th board meeting in Manila, marking the first time it has approved funding requests under the Barbados Implementation Modalities. The five countries — Armenia, Côte d'Ivoire, Jamaica, Somalia and Vanuatu — will use the funding to address different climate-related challenges. Planned areas of support include rebuilding damaged infrastructure, restoring livelihoods and essential services, helping displaced communities and protecting cultural heritage. For Somalia, the funding comes at a time when climate-related disasters continue to affect commu",
+          "pubDate": "Thu, 17 Dec 2026 19:12:03 +0300",
+          "source": "Horn Observer",
+          "lang": "en",
+          "titleIt": "Somalia Among Five Countries to Receive Funding from $83.6 Million Climate Fund"
         }
       ]
     },
     "egypt-economy": {
       "title": "Fragilità economica egiziana",
       "items": [
-        {
-          "title": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti",
-          "link": "https://www.agenzianova.com/a/0/8184981/2026-12-31/speciale-infrastrutture-egitto-governo-punta-a-sette-nuove-zone-franche-per-attrarre-investimenti",
-          "description": "31 dic 16:15 - (Agenzia Nova) - Il governo egiziano punta a investimenti per 7,2 miliardi di dollari attraverso la creazione di sette nuove... (Cae)",
-          "pubDate": "2026-12-31T16:15:25+01:00",
-          "source": "Agenzia Nova",
-          "lang": "it",
-          "titleIt": "Speciale infrastrutture: Egitto, governo punta a sette nuove zone franche per attrarre investimenti"
-        },
         {
           "title": "Italy for Sudan: The Third Phase of the Italian Humanitarian Initiative Begins",
           "link": "https://www.ansa.it/english/news/news_from_embassies/2026/12/30/italy-for-sudan-the-third-phase-of-the-italian-humanitarian-initiative_344624f0-b058-401f-a0eb-1ae9f0fe10e4.html",
@@ -575,24 +548,6 @@
     "gerd-opacity": {
       "title": "Opacità sui rilasci GERD",
       "items": [
-        {
-          "title": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'",
-          "link": "https://allafrica.com/stories/202612310406.html",
-          "description": "[Nile Post] Singer-turned-politician Robert Kyagulanyi, alias Bobi Wine, is set to make a return to music with a new song titled Foot Soldier, scheduled for release in early January 2027.",
-          "pubDate": "Thu, 31 Dec 2026 12:23:41 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Uganda: Bobi Wine Returns to Studio With New Song 'Foot Soldier'"
-        },
-        {
-          "title": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni",
-          "link": "https://allafrica.com/stories/202612310247.html",
-          "description": "[Nile Post] President Museveni has said Uganda's first oil will start flowing in January, 2027.",
-          "pubDate": "Thu, 31 Dec 2026 09:18:50 GMT",
-          "source": "AllAfrica",
-          "lang": "en",
-          "titleIt": "Uganda: Uganda's Oil Taps to Open in January, Says Museveni"
-        },
         {
           "title": "Syria and Egypt condemn regional tensions and Israeli violations",
           "link": "http://www.africanews.com/2026/12/29/syria-and-egypt-condemn-regional-tensions-and-israeli-violations/",
